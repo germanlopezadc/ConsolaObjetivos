@@ -86,6 +86,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(244,248,251,.94);backdro
 .mbtn.on{background:var(--navy);color:#fff;box-shadow:0 1px 4px rgba(4,28,44,.2)}
 .mbtn.on[data-m="MG"]{background:var(--cyan)}
 .mbtn.on[data-m="JETOUR"]{background:var(--amber)}
+.mbtn.on[data-m="CHEVROLET"]{background:#C2410C}
 
 /* ===== JERARQUÍA DE INDICADORES (Meta/Rumbo/Empuje/Arranque/Referencia) ===== */
 .rbtn{padding:6px 11px;border-radius:5px;font-weight:700;font-size:11.5px;color:var(--text-muted);transition:.15s;letter-spacing:.01em}
@@ -155,17 +156,25 @@ tr.row-dim:hover{opacity:1;filter:none}
 .kpi .v small{font-size:12px;color:var(--text-muted);font-weight:500}
 
 /* ===== TABLE ===== */
-.tablewrap{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);overflow:auto;max-height:calc(100vh - 300px);box-shadow:var(--shadow)}
+.tablewrap{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);box-shadow:var(--shadow);overflow:visible}
 table{border-collapse:separate;border-spacing:0;width:100%;min-width:1100px}
-thead th{position:sticky;top:0;z-index:20;background:var(--bg-soft);border-bottom:1px solid var(--border);padding:0}
+thead th{position:sticky;top:calc(var(--header-h,90px) + 28px);z-index:20;background:var(--bg-soft);border-bottom:1px solid var(--border);padding:0}
 .colhead{padding:9px 9px;text-align:right;font-family:var(--mono);font-size:11px;font-weight:600;white-space:nowrap;cursor:pointer;transition:.12s;color:var(--text)}
 .colhead .code{font-size:8.5px;color:var(--text-soft);display:block;font-weight:400;letter-spacing:.03em}
 .colhead:hover{background:var(--cyan-soft)}
 .colhead.focus{background:var(--cyan-soft)}
-.colhead.mg .code{color:var(--cyan-dark)}.colhead.jetour .code{color:var(--amber-ink)}
+.colhead.mg .code{color:var(--cyan-dark)}.colhead.jetour .code{color:var(--amber-ink)}.colhead.chevrolet .code{color:#7C2D12}
+.colhead.subtotal{background:var(--bg-soft);font-weight:700;color:var(--navy);border-left:2px solid var(--border)}
+.colhead.subtotal.mg{color:var(--cyan-dark);border-left-color:var(--cyan)}
+.colhead.subtotal.jetour{color:var(--amber-ink);border-left-color:var(--amber)}
+.colhead.subtotal.chevrolet{color:#7C2D12;border-left-color:#C2410C}
 th.concepto{text-align:left;left:0;z-index:25;background:var(--bg-soft);min-width:290px;padding:10px 16px;font-family:var(--mono);font-size:10px;color:var(--text-muted);letter-spacing:.08em;text-transform:uppercase;font-weight:500}
 th.total{background:#D7EDF8;border-left:1px solid var(--border)}
-.marcahead th{position:sticky;top:0;z-index:21;background:var(--surface);padding:6px 9px;font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;text-align:center;border-bottom:1px solid var(--border);font-weight:600}
+.marcahead th{position:sticky;top:var(--header-h,90px);z-index:21;background:var(--surface);padding:6px 9px;font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;text-align:center;border-bottom:1px solid var(--border);font-weight:600}
+.marcahead th.mg{color:var(--cyan-dark);background:linear-gradient(180deg,var(--cyan-soft) 0%,var(--surface) 100%)}
+.marcahead th.jetour{color:var(--amber-ink);background:linear-gradient(180deg,var(--amber-soft) 0%,var(--surface) 100%)}
+.marcahead th.chevrolet{color:#7C2D12;background:linear-gradient(180deg,#FED7AA 0%,var(--surface) 100%)}
+.marcahead th.subtot{background:var(--bg-soft);color:var(--text-muted);font-style:italic}
 .marcahead .mg{color:var(--cyan-dark)}.marcahead .jetour{color:var(--amber-ink)}
 tbody td{padding:0;border-bottom:1px solid var(--border-soft);font-family:var(--mono);font-size:12px;text-align:right}
 tbody tr:hover td{background:#FAFCFE}
@@ -180,6 +189,14 @@ tbody tr:hover td.concepto{background:#F6FAFD}
 .cell-input input:focus{border-bottom-color:var(--cyan-hover);background:rgba(0,163,224,.1)}
 td.total{background:#EAF6FC;border-left:1px solid var(--border);font-weight:600}
 td.total .cval{color:var(--navy);font-weight:600}
+td.subtotal{background:var(--bg-soft);border-left:2px solid var(--border);font-weight:600}
+td.subtotal .cval{font-weight:600}
+td.subtotal.mg{border-left-color:var(--cyan)}
+td.subtotal.mg .cval{color:var(--cyan-dark)}
+td.subtotal.jetour{border-left-color:var(--amber)}
+td.subtotal.jetour .cval{color:var(--amber-ink)}
+td.subtotal.chevrolet{border-left-color:#C2410C}
+td.subtotal.chevrolet .cval{color:#7C2D12}
 .cgrp{display:flex;align-items:center;gap:9px}
 .cgrp .gtag{font-family:var(--mono);font-size:8.5px;color:var(--text-soft);background:var(--bg-soft);border:1px solid var(--border);padding:2px 6px;border-radius:5px;letter-spacing:.04em;flex:none;white-space:nowrap}
 .clave{font-family:var(--mono);font-size:9.5px;color:var(--text-soft);display:flex;align-items:center;gap:6px;margin-top:3px}
@@ -290,9 +307,10 @@ input[type=file]{display:none}
   </div>
   <div class="mseg" id="mseg">
     <span class="mseg-lbl">Marca</span>
-    <button class="mbtn on" data-m="ALL">Ambos</button>
+    <button class="mbtn on" data-m="ALL">Todas</button>
     <button class="mbtn" data-m="MG">MG</button>
     <button class="mbtn" data-m="JETOUR">Jetour</button>
+    <button class="mbtn" data-m="CHEVROLET">Chevrolet</button>
   </div>
   <div class="toggle" id="tglLoad"><span class="sw"></span><span>Solo objetivos cargables</span></div>
   <button class="btn ghost" id="btnZoom" title="Expandir o colapsar todas las secciones"><i class="ti ti-fold"></i>Colapsar todo</button>
@@ -357,10 +375,19 @@ const SUC = [
  {code:6,name:'MG Guanajuato',marca:'MG'},{code:7,name:'MG Victoria',marca:'MG'},
  {code:8,name:'MG Uruapán',marca:'MG'},{code:13,name:'MG Zamora',marca:'MG'},
  {code:16,name:'MG Frontera',marca:'MG'},
- {code:9,name:'Jetour Corregidora',marca:'JETOUR'},{code:10,name:'Jetour Irapuato',marca:'JETOUR'}
+ {code:9,name:'Jetour Querétaro',marca:'JETOUR'},{code:10,name:'Jetour Irapuato',marca:'JETOUR'},
+ {code:20,name:'Chevrolet La Piedad',marca:'CHEVROLET'},{code:21,name:'Chevrolet Seminuevos',marca:'CHEVROLET'},
+ {code:22,name:'Chevrolet Pénjamo',marca:'CHEVROLET'},{code:23,name:'Chevrolet Arandas',marca:'CHEVROLET'},
+ {code:24,name:'Chevrolet San Juan',marca:'CHEVROLET'},{code:25,name:'Chevrolet Autorama',marca:'CHEVROLET'}
 ];
+// Auto-extender los seeds a la longitud de SUC (rellena con 0 las nuevas sucursales)
+for(const sh of ['Ventas','Posventa']){ if(!MODEL[sh])continue;
+  for(const row of MODEL[sh]){ if(!row.seed)continue;
+    while(row.seed.length < SUC.length) row.seed.push(0);
+  }
+}
 const MESES=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
-let marcaFilter='ALL';  // 'ALL' | 'MG' | 'JETOUR'
+let marcaFilter='ALL';  // 'ALL' | 'MG' | 'JETOUR' | 'CHEVROLET'
 let relMax=5;           // máximo rank visible con énfasis: 2=Meta+Rumbo, 3=+Empuje, 5=Todos
 let relMode='dim';      // 'dim' = atenuar inferiores · 'hide' = ocultarlos
 function relFilterActive(){ return relMax<5; }
@@ -498,21 +525,60 @@ function rankCls(row){ return row.clave? ('lv-'+(row.rank||9)) : 'lv-x'; }
 function isTouched(sh,r,c){ const b=BASE[sh]&&BASE[sh][r]; return b? (Math.abs((+state[sh][r][c]||0)-(+b[c]||0))>1e-9) : false; }
 function cellsFor(sh,row){
   let h=''; const rc=rankCls(row);
-  visCols().forEach(c=>{
-    const s=SUC[c];
-    if(isConsolidado(sh,row.r,c)){
-      h+=`<td class="cell-consol" title="Atracción consolidada en MG Uruapán (CRM)"><span class="cval">↗ Uru</span></td>`;
-    } else if(row.kind==='input'){
-      const dv=inDisp(state[sh][row.r][c],row.unit);
-      const touched=isTouched(sh,row.r,c);
-      h+=`<td class="cell-input ${rc} ${touched?'touched':'untouched'}"><input data-sh="${sh}" data-r="${row.r}" data-c="${c}" value="${(+dv).toFixed(row.unit==='PORC'||row.unit==='RATIO'||row.unit==='MES'?2:(Number.isInteger(+dv)?0:2))}"></td>`;
-    } else {
-      h+=`<td class="cell-calc ${rc}"><span class="cval">${fmt(CALC[sh][c][row.r],row.unit)}</span></td>`;
+  const vis = visCols();
+  // ¿mostrar subtotales? — solo si hay más de una marca visible
+  const mg = vis.filter(i=>SUC[i].marca==='MG').length;
+  const jt = vis.filter(i=>SUC[i].marca==='JETOUR').length;
+  const ch = vis.filter(i=>SUC[i].marca==='CHEVROLET').length;
+  const marcasVisibles = [mg>0, jt>0, ch>0].filter(Boolean).length;
+  const showSubtot = marcasVisibles > 1;
+  // helper: emite las celdas de una marca y su subtotal (si aplica)
+  const emitMarca = (marca) => {
+    let count = 0;
+    vis.forEach(c=>{
+      if(SUC[c].marca !== marca) return;
+      count++;
+      const s=SUC[c];
+      if(isConsolidado(sh,row.r,c)){
+        h+=`<td class="cell-consol" title="Atracción consolidada en MG Uruapán (CRM)"><span class="cval">↗ Uru</span></td>`;
+      } else if(row.kind==='input'){
+        const dv=inDisp(state[sh][row.r][c],row.unit);
+        const touched=isTouched(sh,row.r,c);
+        h+=`<td class="cell-input ${rc} ${touched?'touched':'untouched'}"><input data-sh="${sh}" data-r="${row.r}" data-c="${c}" value="${(+dv).toFixed(row.unit==='PORC'||row.unit==='RATIO'||row.unit==='MES'?2:(Number.isInteger(+dv)?0:2))}"></td>`;
+      } else {
+        h+=`<td class="cell-calc ${rc}"><span class="cval">${fmt(CALC[sh][c][row.r],row.unit)}</span></td>`;
+      }
+    });
+    if(showSubtot && count>0){
+      const sub = subRowMarca(sh, row, marca);
+      h+=`<td class="subtotal ${marca.toLowerCase()} ${rc}"><span class="cval">${sub==null?'—':fmt(sub,row.unit)}</span></td>`;
     }
-  });
+  };
+  emitMarca('MG');
+  emitMarca('JETOUR');
+  emitMarca('CHEVROLET');
   const tot=colTotal(sh,row);
   h+=`<td class="total ${rc}"><span class="cval">${tot==null?'—':fmt(tot,row.unit)}</span></td>`;
   return h;
+}
+// Sumar/calcular el subtotal de una marca para una fila
+function subRowMarca(sh, row, marca){
+  const cols = visCols().filter(c=>SUC[c].marca===marca);
+  if(cols.length===0) return null;
+  // Si es ratio (recálculo), usar la misma lógica que colTotal pero filtrando
+  const rt = (RATIO_TOTAL[sh]||{})[row.r];
+  if(row.kind==='calc' && rt){
+    let num=0, den=0;
+    for(const c of cols){ num += cellVal(sh, rt[0], c); den += cellVal(sh, rt[1], c); }
+    return den===0? 0 : num/den;
+  }
+  // Indicadores aditivos: suma directa
+  if(ADDITIVE.has(row.unit)){
+    let s=0; for(const c of cols) s += cellVal(sh, row.r, c);
+    return s;
+  }
+  // No aditivos (RATIO, PORC, MES, etc.) sin recálculo: mostrar guion
+  return null;
 }
 function tipoChip(row){
   if(!row.tipo) return '';
@@ -530,14 +596,40 @@ function rowTr(sh,row,extra){
 }
 function renderTable(){
   const sh=curTab, t=document.getElementById('grid'), secs=MODEL._sections[sh]||[];
-  const vis=visCols(), ncol=vis.length+2;
-  let mg=vis.filter(i=>SUC[i].marca==='MG').length, jt=vis.length-mg;
+  const vis=visCols();
+  // contar columnas por marca visible
+  const mg = vis.filter(i=>SUC[i].marca==='MG').length;
+  const jt = vis.filter(i=>SUC[i].marca==='JETOUR').length;
+  const ch = vis.filter(i=>SUC[i].marca==='CHEVROLET').length;
+  // mostrar columnas de subtotal solo si hay más de una marca visible
+  const marcasVisibles = [mg>0, jt>0, ch>0].filter(Boolean).length;
+  const showSubtot = marcasVisibles > 1;
+  const nSubtot = showSubtot ? marcasVisibles : 0;
+  const ncol = vis.length + 1 + nSubtot + 1; // concepto + sucursales + subtotales + total
   let h='<thead><tr class="marcahead"><th class="concepto"></th>';
   if(mg) h+=`<th class="mg" colspan="${mg}">◆ MG</th>`;
+  if(showSubtot && mg) h+=`<th class="subtot mg">Σ</th>`;
   if(jt) h+=`<th class="jetour" colspan="${jt}">◆ Jetour</th>`;
+  if(showSubtot && jt) h+=`<th class="subtot jetour">Σ</th>`;
+  if(ch) h+=`<th class="chevrolet" colspan="${ch}">◆ Chevrolet</th>`;
+  if(showSubtot && ch) h+=`<th class="subtot chevrolet">Σ</th>`;
   h+='<th class="total"></th></tr>';
   h+='<tr><th class="concepto">Concepto / Indicador</th>';
-  vis.forEach(i=>{ const s=SUC[i]; h+=`<th class="colhead ${s.marca.toLowerCase()} ${i===focusCol?'focus':''}" data-col="${i}" title="Enfocar embudo">${s.name}<span class="code">SUC ${s.code}</span></th>`; });
+  // helper para emitir colhead de una marca + su subtotal (si aplica)
+  const emitMarca = (marca) => {
+    vis.forEach(i=>{
+      if(SUC[i].marca !== marca) return;
+      const s = SUC[i];
+      h += `<th class="colhead ${s.marca.toLowerCase()} ${i===focusCol?'focus':''}" data-col="${i}" title="Enfocar embudo">${s.name}<span class="code">SUC ${s.code}</span></th>`;
+    });
+    if(showSubtot){
+      const cnt = vis.filter(i=>SUC[i].marca===marca).length;
+      if(cnt>0) h += `<th class="colhead subtotal ${marca.toLowerCase()}">Σ ${marca==='CHEVROLET'?'Chev':marca}<span class="code">${cnt} suc</span></th>`;
+    }
+  };
+  emitMarca('MG');
+  emitMarca('JETOUR');
+  emitMarca('CHEVROLET');
   const totLbl = marcaFilter==='ALL'?'GRUPO':marcaFilter;
   h+=`<th class="colhead total">Total<span class="code">${totLbl}</span></th></tr></thead><tbody>`;
   secs.forEach((sec,si)=>{
@@ -585,20 +677,41 @@ function updateZoomBtn(){ const b=document.getElementById('btnZoom'); if(!b)retu
 /* ===================== KPIs ===================== */
 function sumRow(sh,r){ let s=0; for(const c of visCols()) s+=cellVal(sh,r,c); return s; }
 function renderKPIs(){
-  const facturas=sumRow('Ventas',44), facturacion=sumRow('Ventas',48),
-        utilidad=sumRow('Ventas',50)+sumRow('Ventas',71),
-        afluencia=sumRow('Ventas',31),
-        ordenes=sumRow('Posventa',48), ventasSE=sumRow('Posventa',53);
-  let loadables=0; for(const sh of ['Ventas','Posventa']) loadables+=MODEL[sh].filter(x=>x.clave).length;
-  const objetivos=loadables*visCols().length;
-  const k=[
-    ['Unidades plan · Nuevos',fmt(facturas,'VEH'),''],
-    ['Facturación Autos',fmt(facturacion,'MXN'),'b4'],
-    ['Utilidad bruta Autos',fmt(utilidad,'MXN'),'b3'],
-    ['Afluencia objetivo',fmt(afluencia,'CLI'),'b2'],
-    ['Órdenes taller',fmt(ordenes,'ORD'),'b2'],
-    ['Objetivos a cargar',objetivos.toLocaleString('es-MX'),'b3']
-  ];
+  let loadables=0;
+  for(const sh of ['Ventas','Posventa']) loadables += MODEL[sh].filter(x=>x.clave).length;
+  const objetivos = loadables * visCols().length;
+  let k;
+  if(curTab === 'Posventa'){
+    // KPIs específicos de Posventa
+    const ordenes      = sumRow('Posventa', 48);  // Órdenes Recibidas
+    const ventasSE     = sumRow('Posventa', 53);  // Ventas Totales Servicio
+    const utilSE       = sumRow('Posventa', 54);  // Utilidad Bruta Servicio
+    const ventasRE     = sumRow('Posventa', 69);  // Total Ventas Refacciones
+    const utilRE       = sumRow('Posventa', 72);  // Utilidad Bruta Refacciones
+    k = [
+      ['Órdenes recibidas',     fmt(ordenes,'ORD'), ''],
+      ['Ventas Servicio',       fmt(ventasSE,'MXN'), 'b4'],
+      ['Utilidad Servicio',     fmt(utilSE,'MXN'),  'b3'],
+      ['Ventas Refacciones',    fmt(ventasRE,'MXN'),'b2'],
+      ['Utilidad Refacciones',  fmt(utilRE,'MXN'),  'b2'],
+      ['Objetivos a cargar',    objetivos.toLocaleString('es-MX'),'b3']
+    ];
+  } else {
+    // KPIs específicos de Ventas (también se usan en Embudo)
+    const facturas    = sumRow('Ventas', 44);  // Facturas
+    const facturacion = sumRow('Ventas', 48);  // Facturación
+    const utilidad    = sumRow('Ventas', 50) + sumRow('Ventas', 71); // Utilidad Nuevos + Seminuevos
+    const afluencia   = sumRow('Ventas', 31);  // Afluencia
+    const leads       = sumRow('Ventas', 14);  // Leads Digitales
+    k = [
+      ['Unidades plan · Nuevos', fmt(facturas,'VEH'),    ''],
+      ['Facturación Autos',      fmt(facturacion,'MXN'), 'b4'],
+      ['Utilidad bruta Autos',   fmt(utilidad,'MXN'),    'b3'],
+      ['Afluencia objetivo',     fmt(afluencia,'CLI'),   'b2'],
+      ['Leads totales',          fmt(leads,'CLI'),       'b2'],
+      ['Objetivos a cargar',     objetivos.toLocaleString('es-MX'),'b3']
+    ];
+  }
   document.getElementById('kpis').innerHTML=k.map(([a,b,cl])=>
     `<div class="kpi ${cl}"><div class="k">${a}</div><div class="v">${b}</div></div>`).join('');
 }
@@ -803,22 +916,228 @@ document.getElementById('modalDownload').onclick=()=>{download(modalPayload,moda
 document.getElementById('modalX').onclick=closeModal;
 document.getElementById('modal').onclick=e=>{if(e.target.id==='modal')closeModal();};
 
-document.getElementById('btnSavePlan').onclick=()=>{
-  const plan={meta:{anio:document.getElementById('pAnio').value,mes:document.getElementById('pMes').value,
-    version:document.getElementById('pVersion').value,tipo:document.getElementById('pTipo').value,frec:document.getElementById('pFrec').value,
-    guardado:new Date().toISOString()},state,base:BASE};
-  download(JSON.stringify(plan,null,1),`Plan_ADC_${periodStamp()}.json`,'application/json');
-  toast('Plan guardado');
-};
-document.getElementById('btnLoadPlan').onclick=()=>{const i=document.createElement('input');i.type='file';i.accept='.json';
-  i.onchange=e=>{const f=e.target.files[0];if(!f)return;const rd=new FileReader();
-    rd.onload=ev=>{try{const p=JSON.parse(ev.target.result);
-      if(p.state){state=p.state;}
-      if(p.base){BASE=p.base;} else {snapshotBase();}
-      if(p.meta){document.getElementById('pAnio').value=p.meta.anio;document.getElementById('pMes').value=p.meta.mes;
-        document.getElementById('pVersion').value=p.meta.version;document.getElementById('pTipo').value=p.meta.tipo;document.getElementById('pFrec').value=p.meta.frec;}
-      recalcAll();renderAll();toast('Plan cargado');}catch(err){toast('Archivo inválido');}};
-    rd.readAsText(f);};
+/* ===================== PLAN POR MARCA · Save / Load ===================== */
+
+// Versión cargada en memoria por marca (para sugerir la siguiente al guardar)
+let lastVersionByMarca = {MG:0, JETOUR:0, CHEVROLET:0};
+
+// Devuelve los índices de columnas de SUC para una marca
+function colsDeMarca(marca){
+  return SUC.map((s,i)=>s.marca===marca?i:-1).filter(i=>i>=0);
+}
+
+// Construye el JSON exportable para una marca (formato portable usando código de sucursal)
+function buildPlanByMarca(marca, versionArchivo){
+  const cols = colsDeMarca(marca);
+  const stateMarca = {Ventas:{}, Posventa:{}};
+  const baseMarca = {Ventas:{}, Posventa:{}};
+  for(const sh of ['Ventas','Posventa']){
+    for(const r in state[sh]){
+      stateMarca[sh][r] = {};
+      cols.forEach(i => stateMarca[sh][r][SUC[i].code] = state[sh][r][i]);
+      if(BASE[sh] && BASE[sh][r]){
+        baseMarca[sh][r] = {};
+        cols.forEach(i => baseMarca[sh][r][SUC[i].code] = BASE[sh][r][i]);
+      }
+    }
+  }
+  return {
+    meta:{
+      marca,
+      anio: document.getElementById('pAnio').value,
+      mes: document.getElementById('pMes').value,
+      version_plan: document.getElementById('pVersion').value,
+      tipo: document.getElementById('pTipo').value,
+      frec: document.getElementById('pFrec').value,
+      version_archivo: versionArchivo,
+      guardado: new Date().toISOString(),
+      sucursales: cols.map(i=>({code:SUC[i].code, name:SUC[i].name}))
+    },
+    state: stateMarca,
+    base: baseMarca
+  };
+}
+
+// Aplica un plan cargado: solo toca las sucursales de la marca del archivo
+function applyPlanByMarca(plan){
+  if(!plan || !plan.meta) throw new Error('Archivo sin metadatos');
+  const marca = plan.meta.marca;
+  if(!marca) throw new Error('El archivo no especifica marca');
+  const cols = colsDeMarca(marca);
+  if(cols.length===0) throw new Error('Marca desconocida en este sistema: ' + marca);
+
+  // Mapa code → índice actual en SUC
+  const codeToIdx = {};
+  cols.forEach(i => codeToIdx[SUC[i].code] = i);
+
+  // Aplicar state (solo las columnas de esa marca, preservando otras)
+  for(const sh of ['Ventas','Posventa']){
+    if(!plan.state || !plan.state[sh]) continue;
+    for(const r in plan.state[sh]){
+      if(!state[sh][r]) state[sh][r] = new Array(SUC.length).fill(0);
+      const cells = plan.state[sh][r];
+      for(const code in cells){
+        const idx = codeToIdx[code];
+        if(idx !== undefined) state[sh][r][idx] = +cells[code] || 0;
+      }
+    }
+  }
+
+  // Aplicar base (similar, sin tocar otras marcas)
+  for(const sh of ['Ventas','Posventa']){
+    if(!plan.base || !plan.base[sh]) continue;
+    for(const r in plan.base[sh]){
+      if(!BASE[sh][r]) BASE[sh][r] = new Array(SUC.length).fill(0);
+      const cells = plan.base[sh][r];
+      for(const code in cells){
+        const idx = codeToIdx[code];
+        if(idx !== undefined) BASE[sh][r][idx] = +cells[code] || 0;
+      }
+    }
+  }
+
+  // Aplicar periodo (si viene en el archivo y el actual está vacío/default)
+  if(plan.meta.anio) document.getElementById('pAnio').value = plan.meta.anio;
+  if(plan.meta.mes) document.getElementById('pMes').value = plan.meta.mes;
+  if(plan.meta.version_plan) document.getElementById('pVersion').value = plan.meta.version_plan;
+  if(plan.meta.tipo) document.getElementById('pTipo').value = plan.meta.tipo;
+  if(plan.meta.frec) document.getElementById('pFrec').value = plan.meta.frec;
+
+  // Trackear versión cargada para sugerir la siguiente al guardar
+  if(plan.meta.version_archivo) lastVersionByMarca[marca] = +plan.meta.version_archivo;
+
+  return {marca, version: plan.meta.version_archivo||1, sucursales: cols.length};
+}
+
+// Modal de Guardar plan (reutiliza #modal pero con form propio)
+function abrirSaveModal(){
+  // Detectar marca: si filtro está en una marca, usarla; si ALL, pedir
+  const filtroMarca = marcaFilter;
+  const debePedirMarca = filtroMarca === 'ALL';
+  const marcaSugerida = debePedirMarca ? 'MG' : filtroMarca;
+  const versionSugerida = (lastVersionByMarca[marcaSugerida] || 0) + 1;
+  const periodo = `${MESES[+document.getElementById('pMes').value-1]} ${document.getElementById('pAnio').value}`;
+
+  const body = `
+    <div style="display:flex;flex-direction:column;gap:18px;padding:6px 4px">
+      <div style="background:var(--cyan-soft);border-left:3px solid var(--cyan);padding:11px 14px;border-radius:6px;font-size:12.5px;color:var(--navy);line-height:1.55">
+        <b>Plan por marca · ${periodo}</b><br>
+        Se guardará un archivo con los datos solo de la marca seleccionada. No afecta a las otras marcas.
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+        <div class="pfield" style="gap:6px">
+          <label style="font-family:var(--mono);font-size:10px;color:var(--text-muted);letter-spacing:.09em;text-transform:uppercase;font-weight:500">Marca</label>
+          <select id="saveMarca" style="background:transparent;border:none;border-bottom:1px solid var(--border);padding:6px 0;font-size:14px;outline:none;color:var(--text)" ${debePedirMarca?'':'disabled'}>
+            <option value="MG" ${marcaSugerida==='MG'?'selected':''}>MG</option>
+            <option value="JETOUR" ${marcaSugerida==='JETOUR'?'selected':''}>JETOUR</option>
+            <option value="CHEVROLET" ${marcaSugerida==='CHEVROLET'?'selected':''}>CHEVROLET</option>
+          </select>
+        </div>
+        <div class="pfield" style="gap:6px">
+          <label style="font-family:var(--mono);font-size:10px;color:var(--text-muted);letter-spacing:.09em;text-transform:uppercase;font-weight:500">Versión del archivo</label>
+          <input id="saveVersion" type="number" min="1" value="${versionSugerida}" style="background:transparent;border:none;border-bottom:1px solid var(--border);padding:6px 0;font-size:14px;outline:none;color:var(--text);width:100px">
+        </div>
+      </div>
+      <div id="saveResumen" style="font-family:var(--mono);font-size:11.5px;color:var(--text-muted);background:var(--bg-soft);padding:10px 12px;border-radius:6px">
+        Archivo: <b id="saveFileName" style="color:var(--navy)">${`Plan_${marcaSugerida}_${document.getElementById('pAnio').value}-${String(+document.getElementById('pMes').value).padStart(2,'0')}_v${versionSugerida}.json`}</b><br>
+        Sucursales incluidas: <b id="saveSucs" style="color:var(--navy)">${colsDeMarca(marcaSugerida).length} de ${marcaSugerida}</b>
+      </div>
+    </div>
+  `;
+
+  // Guardar referencias originales para restaurar al cerrar
+  const dl = document.getElementById('modalDownload');
+  const cp = document.getElementById('modalCopy');
+  const onclickDLOriginal = dl.onclick;
+  const dlInnerOriginal = dl.innerHTML;
+  const cpDisplayOriginal = cp.style.display;
+
+  document.getElementById('modalTitle').textContent = 'Guardar plan';
+  document.getElementById('modalBody').innerHTML = body;
+  cp.style.display = 'none';
+  dl.innerHTML = '<i class="ti ti-device-floppy"></i>Guardar';
+
+  // Actualizar resumen al cambiar marca o versión
+  const upd = () => {
+    const m = document.getElementById('saveMarca').value;
+    const v = +document.getElementById('saveVersion').value || 1;
+    const fn = `Plan_${m}_${document.getElementById('pAnio').value}-${String(+document.getElementById('pMes').value).padStart(2,'0')}_v${v}.json`;
+    document.getElementById('saveFileName').textContent = fn;
+    document.getElementById('saveSucs').textContent = `${colsDeMarca(m).length} de ${m}`;
+  };
+  document.getElementById('saveMarca').addEventListener('change', upd);
+  document.getElementById('saveVersion').addEventListener('input', upd);
+
+  // Restaurar estado original cuando cierre el modal (por cualquier vía)
+  const restaurar = () => {
+    dl.onclick = onclickDLOriginal;
+    dl.innerHTML = dlInnerOriginal;
+    cp.style.display = cpDisplayOriginal;
+  };
+
+  // Click en "Guardar": construir y descargar
+  dl.onclick = () => {
+    const m = document.getElementById('saveMarca').value;
+    const v = +document.getElementById('saveVersion').value || 1;
+    const plan = buildPlanByMarca(m, v);
+    const fn = `Plan_${m}_${document.getElementById('pAnio').value}-${String(+document.getElementById('pMes').value).padStart(2,'0')}_v${v}.json`;
+    download(JSON.stringify(plan,null,1), fn, 'application/json');
+    lastVersionByMarca[m] = v;
+    toast(`Plan ${m} v${v} guardado`);
+    restaurar();
+    closeModal();
+  };
+
+  // Si cierran con X o click fuera, también restaurar
+  const origX = document.getElementById('modalX').onclick;
+  document.getElementById('modalX').onclick = () => { restaurar(); closeModal(); document.getElementById('modalX').onclick = origX; };
+
+  document.getElementById('modal').classList.add('open');
+}
+
+document.getElementById('btnSavePlan').onclick = abrirSaveModal;
+
+document.getElementById('btnLoadPlan').onclick = () => {
+  const i = document.createElement('input');
+  i.type = 'file';
+  i.accept = '.json';
+  i.onchange = e => {
+    const f = e.target.files[0]; if(!f) return;
+    const rd = new FileReader();
+    rd.onload = ev => {
+      try {
+        const plan = JSON.parse(ev.target.result);
+        // Validar formato
+        if(!plan.meta || !plan.meta.marca){
+          // Compatibilidad: archivo viejo sin marca (formato anterior)
+          if(plan.state && plan.base !== undefined){
+            if(!confirm('Este archivo es del formato anterior (sin marca). Se cargará como plan consolidado de todas las marcas. ¿Continuar?')) return;
+            state = plan.state;
+            BASE = plan.base || (snapshotBase(), BASE);
+            if(plan.meta){
+              if(plan.meta.anio) document.getElementById('pAnio').value = plan.meta.anio;
+              if(plan.meta.mes) document.getElementById('pMes').value = plan.meta.mes;
+              if(plan.meta.version) document.getElementById('pVersion').value = plan.meta.version;
+              if(plan.meta.tipo) document.getElementById('pTipo').value = plan.meta.tipo;
+              if(plan.meta.frec) document.getElementById('pFrec').value = plan.meta.frec;
+            }
+            recalcAll(); renderAll();
+            toast('Plan consolidado cargado (formato anterior)');
+            return;
+          }
+          throw new Error('Archivo no reconocido');
+        }
+        // Formato nuevo por marca
+        const info = applyPlanByMarca(plan);
+        recalcAll(); renderAll();
+        toast(`Plan ${info.marca} v${info.version} cargado · ${info.sucursales} sucursales`);
+      } catch(err){
+        console.error(err);
+        toast('Archivo inválido: ' + err.message);
+      }
+    };
+    rd.readAsText(f);
+  };
   i.click();
 };
 document.getElementById('btnReset').onclick=()=>{if(confirm('¿Restaurar todos los drivers a los valores originales del Excel? Esto también fija esa referencia como base del mes.')){seedState();recalcAll();renderAll();toast('Valores restaurados');}};
@@ -842,6 +1161,7 @@ document.querySelectorAll('.tab').forEach(tb=>tb.addEventListener('click',()=>{
   document.getElementById('view-embudo').style.display=isEmb?'block':'none';
   document.getElementById('btnZoom').style.display=isEmb?'none':'inline-flex';
   if(isEmb)renderEmbudo(); else {updateZoomBtn();renderTable();}
+  renderKPIs();
 }));
 document.getElementById('btnZoom').onclick=function(){ setAllCollapsed(this.dataset.mode==='collapse'); };
 document.querySelectorAll('#mseg .mbtn').forEach(b=>b.addEventListener('click',()=>{
@@ -869,8 +1189,17 @@ function initParams(){
   const mS=document.getElementById('pMes');MESES.forEach((m,i)=>{const o=document.createElement('option');o.value=i+1;o.textContent=m;if(i===4)o.selected=true;mS.appendChild(o);});
   ['Ventas','Posventa'].forEach(sh=>collapsed[sh]=new Set((MODEL._sections[sh]||[]).map((_,i)=>i))); // arranca colapsado (vista resumen)
 }
+// Calcular dinámicamente la altura del header del sitio y exponerla como CSS var,
+// para que el thead de la tabla quede sticky justo debajo (no tapado por el header).
+function updateHeaderHeight(){
+  const h = document.querySelector('header');
+  if(!h) return;
+  document.documentElement.style.setProperty('--header-h', h.offsetHeight + 'px');
+}
+window.addEventListener('resize', updateHeaderHeight);
+window.addEventListener('load', updateHeaderHeight);
 function renderAll(){updateZoomBtn();renderTable();renderKPIs();updateRevChip();if(curTab==='Embudo')renderEmbudo();}
-initParams();recalcAll();renderAll();
+initParams();recalcAll();renderAll();updateHeaderHeight();
 </script>
 </body>
 </html>
