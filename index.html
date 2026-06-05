@@ -6,23 +6,23 @@
 <title>Consola de Planeación de Objetivos · Grupo ADC</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Nunito+Sans:opsz,wght@6..12,400;6..12,500;6..12,600;6..12,700;6..12,800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <style>
 :root{
-  --bg:#F3F7FB; --bg-soft:#E8EEF4; --surface:#FFFFFF;
-  --navy:#051C2C; --navy-soft:#0A2A40;
-  --cyan:#00A2E0; --cyan-hover:#0086BC; --cyan-soft:#DDF1FB; --cyan-dark:#006A96;
-  --text:#051C2C; --text-muted:#51647A; --text-soft:#8493A4;
-  --border:#D6E0EA; --border-soft:#EDF2F7;
-  --success:#1A8F6B; --success-soft:#E4F4EE;
-  --warning:#B5851E; --warning-soft:#F8F0DD; --amber:#D89A3A; --amber-ink:#7C5A1C; --amber-soft:#FFF1D8;
-  --danger:#C6463A; --danger-soft:#FBE9E7;
-  --r-sm:6px; --r:10px; --r-lg:16px;
-  --shadow:0 2px 8px rgba(5,28,44,.07); --shadow-lg:0 8px 32px rgba(5,28,44,.10);
-  --sans:'IBM Plex Sans',system-ui,sans-serif;
-  --serif:'IBM Plex Sans',sans-serif;
-  --mono:'IBM Plex Mono',ui-monospace,monospace;
+  --bg:#F4F8FB; --bg-soft:#E8F1F7; --surface:#FFFFFF;
+  --navy:#041C2C; --navy-soft:#0A2A3F;
+  --cyan:#00A3E0; --cyan-hover:#0085BC; --cyan-soft:#DAF1FB; --cyan-dark:#00547A;
+  --text:#041C2C; --text-muted:#5A7180; --text-soft:#8FA3B0;
+  --border:#DCE5EC; --border-soft:#ECF1F5;
+  --success:#2E7D5E; --success-soft:#DCEFE6;
+  --warning:#B8842C; --warning-soft:#F4E7C6; --amber:#D89A3A; --amber-ink:#7C5A1C; --amber-soft:#FFF1D8;
+  --danger:#C2451F; --danger-soft:#FAE3D9;
+  --r-sm:6px; --r:10px; --r-lg:14px;
+  --shadow:0 2px 8px rgba(4,28,44,.07); --shadow-lg:0 8px 32px rgba(4,28,44,.10);
+  --sans:'Nunito Sans','Helvetica Neue',sans-serif;
+  --serif:'Fraunces',Georgia,serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 em{font-style:normal}
@@ -34,7 +34,7 @@ input,select{font-family:inherit;color:inherit}
 .wrap{max-width:1640px;margin:0 auto;padding:0 24px 90px}
 
 /* ===== HEADER ===== */
-header{position:sticky;top:0;z-index:40;background:rgba(243,247,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+header{position:sticky;top:0;z-index:40;background:rgba(244,248,251,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
 .head-in{max-width:1640px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:13px;min-width:0}
 .logo{width:42px;height:42px;border-radius:11px;background:var(--navy);display:grid;place-items:center;font-family:var(--serif);font-weight:500;color:#fff;font-size:21px;flex:none;box-shadow:var(--shadow)}
@@ -57,7 +57,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(243,247,251,.94);backdro
 .tab{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:6px;font-weight:700;font-size:12.5px;color:var(--text-muted);transition:.15s;letter-spacing:.01em}
 .tab .dot{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.45}
 .tab:hover{color:var(--text)}
-.tab.on{background:var(--cyan);color:#fff;box-shadow:0 1px 4px rgba(0,162,224,.25)}
+.tab.on{background:var(--cyan);color:#fff;box-shadow:0 1px 4px rgba(0,163,224,.25)}
 .tab.on .dot{opacity:1;background:#fff}
 .tab.on.posventa{background:var(--amber)}
 .tab.on.embudo{background:var(--navy)}
@@ -83,7 +83,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(243,247,251,.94);backdro
 .mseg-lbl{font-family:var(--mono);font-size:9px;letter-spacing:.1em;text-transform:uppercase;color:var(--text-soft);font-weight:600;padding:0 8px 0 6px}
 .mbtn{padding:6px 13px;border-radius:5px;font-weight:700;font-size:12px;color:var(--text-muted);transition:.15s;letter-spacing:.01em}
 .mbtn:hover{color:var(--text)}
-.mbtn.on{background:var(--navy);color:#fff;box-shadow:0 1px 4px rgba(5,28,44,.2)}
+.mbtn.on{background:var(--navy);color:#fff;box-shadow:0 1px 4px rgba(4,28,44,.2)}
 .mbtn.on[data-m="MG"]{background:var(--cyan)}
 .mbtn.on[data-m="JETOUR"]{background:var(--amber)}
 .mbtn.on[data-m="CHEVROLET"]{background:#C2410C}
@@ -97,7 +97,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(243,247,251,.94);backdro
 .rbtn.mode[data-mode="hide"]{background:var(--cyan-soft);color:var(--cyan-dark)}
 .tchip{font-family:var(--mono);font-size:8px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:10px;flex:none;white-space:nowrap;border:1px solid transparent}
 .t-meta{background:#FBE3D6;color:#9A3412;border-color:#F3C5AE}
-.t-rumbo{background:#DDF1FB;color:var(--cyan-dark);border-color:#B5E2F5}
+.t-rumbo{background:#DAF1FB;color:var(--cyan-dark);border-color:#B5E2F5}
 .t-empuje{background:#E4EDF3;color:#3D5A6C;border-color:#D2DFE8}
 .t-arranque{background:#EEF1F4;color:#6B7C88;border-color:#E0E6EB}
 .t-refer{background:#F2F4F6;color:#97A4AE;border-color:#E8ECEF}
@@ -131,7 +131,7 @@ tr.row-dim:hover{opacity:1;filter:none}
 
 /* ===== ESTADO DE REVISIÓN ===== */
 .cell-input{position:relative}
-.cell-input.untouched::after{content:"";position:absolute;top:5px;right:5px;width:6px;height:6px;border-radius:50%;background:var(--danger);box-shadow:0 0 0 2px rgba(198,70,58,.15)}
+.cell-input.untouched::after{content:"";position:absolute;top:5px;right:5px;width:6px;height:6px;border-radius:50%;background:var(--danger);box-shadow:0 0 0 2px rgba(194,69,31,.15)}
 .cell-input.touched input{color:var(--cyan-dark)}
 
 /* indicador de progreso de revisión */
@@ -186,7 +186,7 @@ tbody tr:hover td.concepto{background:#F6FAFD}
 .cell-consol .cval{color:var(--amber-ink);font-size:10px;font-style:italic;opacity:.8}
 .cell-input{background:var(--cyan-soft)}
 .cell-input input{width:100%;background:none;border:none;border-bottom:1px dashed var(--cyan);color:var(--cyan-dark);font-family:var(--mono);font-weight:600;font-size:12px;text-align:right;padding:8px 9px;outline:none}
-.cell-input input:focus{border-bottom-color:var(--cyan-hover);background:rgba(0,162,224,.1)}
+.cell-input input:focus{border-bottom-color:var(--cyan-hover);background:rgba(0,163,224,.1)}
 td.total{background:#EAF6FC;border-left:1px solid var(--border);font-weight:600}
 td.total .cval{color:var(--navy);font-weight:600}
 td.subtotal{background:var(--bg-soft);border-left:2px solid var(--border);font-weight:600}
@@ -232,7 +232,7 @@ tr.is-summary td.concepto .cgrp span:first-child{font-weight:700}
 .fstage .ftop{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:5px}
 .fstage .fname{font-weight:600;font-size:12.5px;color:var(--text)}
 .fstage .fval{font-family:var(--mono);font-weight:600;font-size:14px;color:var(--navy)}
-.fbar{height:30px;border-radius:7px;background:linear-gradient(90deg,var(--cyan),var(--cyan-dark));position:relative;min-width:3px;transition:width .5s cubic-bezier(.2,.8,.2,1);box-shadow:0 2px 8px rgba(0,162,224,.22)}
+.fbar{height:30px;border-radius:7px;background:linear-gradient(90deg,var(--cyan),var(--cyan-dark));position:relative;min-width:3px;transition:width .5s cubic-bezier(.2,.8,.2,1);box-shadow:0 2px 8px rgba(0,163,224,.22)}
 .fconv{font-family:var(--mono);font-size:9.5px;color:var(--success);margin-top:4px;text-align:right;letter-spacing:.02em;font-weight:500}
 .selrow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:18px}
 .selrow .schip{padding:6px 12px;border-radius:7px;border:1px solid var(--border);background:var(--surface);font-family:var(--mono);font-size:11px;cursor:pointer;transition:.12s;color:var(--text-muted)}
@@ -246,7 +246,7 @@ tr.is-summary td.concepto .cgrp span:first-child{font-weight:700}
 .fin .fv.pos{color:var(--success)}
 
 /* ===== MODAL ===== */
-.modal{position:fixed;inset:0;background:rgba(5,28,44,.42);backdrop-filter:blur(4px);z-index:100;display:none;align-items:center;justify-content:center;padding:24px}
+.modal{position:fixed;inset:0;background:rgba(4,28,44,.42);backdrop-filter:blur(4px);z-index:100;display:none;align-items:center;justify-content:center;padding:24px}
 .modal.open{display:flex}
 .mbox{background:var(--surface);border:1px solid var(--border);border-radius:var(--r-lg);width:min(940px,96vw);max-height:88vh;display:flex;flex-direction:column;overflow:hidden;box-shadow:var(--shadow-lg)}
 .mhead{padding:17px 22px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:12px}
@@ -368,7 +368,7 @@ input[type=file]{display:none}
 
 <script>
 /* ===================== MODELO (inyectado del Excel original) ===================== */
-const MODEL = {"Ventas":[{"r":4,"label":"Industria Total","grupo":"Mercado","clave":"AN_AN_VentasIndustria_VEH","depto":"AN","kind":"input","unit":"VEH","seed":[430,435,168,210,113,55,210,800,435],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":1},{"r":5,"label":"MS Total","grupo":"","clave":"AN_AN_ParticipacionMercado_PORC","depto":"AN","kind":"calc","unit":"PORC","seed":[0.15814,0.156322,0.190476,0.171429,0.283186,0.272727,0.109524,0.0325,0.027586],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":6,"label":"Industria Comp.","grupo":"","clave":"AN_AN_VentasCompetitiva_VEH","depto":"AN","kind":"input","unit":"VEH","seed":[686,722,339,455,394,228,794,1400,722],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":1},{"r":7,"label":"MS Competitivo","grupo":"","clave":null,"depto":"AN","kind":"calc","unit":"PORC","seed":[0.099125,0.094183,0.094395,0.079121,0.081218,0,0.028967,0.018571,0.01662],"tipo":null,"rank":9,"vol":0},{"r":8,"label":"LeadMarca 65%","grupo":"Atracción de Clientes","clave":"AC_AC_ProspectosMarca_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[412,433,339,273,435,0,238,238,123],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":9,"label":"Industria/Leads Marca","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.6,0.6,1,0.6,0.7,0,0.3,0.17,0.17],"tipo":null,"rank":9,"vol":0},{"r":10,"label":"LeadsMeta 82%","grupo":"","clave":"AC_AC_ProspectosADC_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[549,578,271,364,498,0,159,451,232],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":11,"label":"Industria/Leads Piso","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.8,0.8,0.8,0.8,0.8,0,0.2,0.322,0.322],"tipo":null,"rank":9,"vol":0},{"r":12,"label":"LeadsSeminuevos","grupo":"","clave":"AC_AC_ProspectosSeminuevos_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[0,0,0,0,0,0,0,0,0],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":13,"label":"Industria/Leads Piso","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0,0,0,0,0,0,0,0,0],"tipo":null,"rank":9,"vol":0},{"r":14,"label":"Leads Digitales","grupo":"","clave":"AC_AC_ProspectosDigitales_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[961,1011,610,637,933,0,397,689,355],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":15,"label":"Industria/Leads Piso","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"RATIO","seed":[1.400875,1.400277,1.79941,1.4,2.36802,0,0.5,0.492143,0.49169],"tipo":null,"rank":9,"vol":0},{"r":16,"label":"Costo Prom Leads","grupo":"","clave":"AC_AC_ProspectosCostoProm_CLI","depto":"AC","kind":"input","unit":"CLI","seed":[85,85,85,85,85,85,85,85,85],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":1},{"r":17,"label":"Presupuesto Necesario","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"MXN","seed":[81685,85935,51850,54145,79305,0,33745,58565,30175],"tipo":null,"rank":9,"vol":0},{"r":18,"label":"Prospeccion 53%","grupo":"","clave":"AC_AC_ProspectosAsesores_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[103,361,339,228,311,0,238,154,79],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":19,"label":"Industria/Prospección","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.15,0.5,1,0.5,0.5,0.53,0.3,0.11,0.11],"tipo":null,"rank":9,"vol":0},{"r":20,"label":"Piso 17%","grupo":"","clave":"AC_AC_Piso_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[110,116,47,55,93,0,95,70,36],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":21,"label":"Industria/Piso","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.16,0.16,0.14,0.12,0.15,0.12,0.12,0.05,0.05],"tipo":null,"rank":9,"vol":0},{"r":22,"label":"Citas Prospección","grupo":"BDC","clave":"AN_AN_CitasProspeccion_CLI","depto":"AN","kind":"calc","unit":"CLI","seed":[77,54,51,41,233,0,43,23,12],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":23,"label":"Prospeccion/Cita","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.75,0.15,0.15,0.18,0.75,0.75,0.18,0.15,0.15],"tipo":null,"rank":9,"vol":0},{"r":24,"label":"Citas Agendadas Digital","grupo":"","clave":"BDC_BDC_CitasAgendadas_CLI","depto":"BDC","kind":"calc","unit":"CLI","seed":[192,202,122,127,187,0,79,138,71],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":25,"label":"Ratio Lead/Cita","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"tipo":null,"rank":9,"vol":0},{"r":26,"label":"Citas Asistidas Digital","grupo":"","clave":"BDC_BDC_CitasAsistidas_CLI","depto":"BDC","kind":"calc","unit":"CLI","seed":[106,111,67,70,103,0,44,76,39],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":27,"label":"Ratio Lead/Cita","grupo":"","clave":"BDC_BDC_ConversionCitas_PORC","depto":"BDC","kind":"input","unit":"PORC","seed":[0.11,0.11,0.11,0.11,0.11,0.11,0.11,0.11,0.11],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":28,"label":"Tiempo de Respuesta a Contactos","grupo":"","clave":"BDC_BDC_TiempoRespuesta_MIN","depto":"BDC","kind":"input","unit":"MIN","seed":[3,3,3,3,3,3,3,3,3],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":29,"label":"Citas Seminuevos","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"CLI","seed":[0,0,0,0,0,0,0,0,0],"tipo":null,"rank":9,"vol":0},{"r":30,"label":"Ratio Lead/Cita","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.12,0.2,0.12,0.12,0.12,0.12,0.12,0.2,0.2],"tipo":null,"rank":9,"vol":0},{"r":31,"label":"Afluencia","grupo":"Autos Nuevos","clave":"AC_AC_Afluencia_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[293,281,165,166,429,0,182,169,87],"tipo":"2RU","rank":2,"clase":"DESEMPEÑO","vol":0},{"r":32,"label":"Conversión Citas a Ventas","grupo":"","clave":"AN_AN_ConvCitasVentas_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.23,0.23,0.23,0.23,0.2,0,0.15,0.16,0.16],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":33,"label":"Conversion Piso a Ventas","grupo":"","clave":"AN_AN_ConvPisoVentas_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.23,0.23,0.23,0.23,0.2,0,0.15,0.16,0.16],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":34,"label":"Conversion Prospeccíon a Ventas","grupo":"","clave":"AN_AN_ConvProspeccionVentas_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.23,0.23,0.23,0.23,0.2,0,0.15,0.16,0.16],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":35,"label":"Demos","grupo":"","clave":"AN_AN_Demos_CLI","depto":"AN","kind":"calc","unit":"CLI","seed":[117,112,66,66,172,0,73,68,35],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":36,"label":"Afluencia/Demos","grupo":"","clave":"AN_AN_ConvProspectoDemo_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.4,0.4,0.4,0.4,0.4,0.3,0.4,0.4,0.4],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":37,"label":"Solictudes de Credito","grupo":"","clave":"FI_FI_FinanciamientoSolicitudes_CLI","depto":"FI","kind":"calc","unit":"CLI","seed":[132,126,74,100,0,0,109,76,39],"tipo":"2RU","rank":2,"clase":"DESEMPEÑO","vol":0},{"r":38,"label":"Afluencia/Solicitud","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.45,0.45,0.45,0.6,0.45,0.45,0.6,0.45,0.45],"tipo":null,"rank":9,"vol":0},{"r":39,"label":"Contratos","grupo":"","clave":"FI_FI_Contratos_CLI","depto":"FI","kind":"calc","unit":"CLI","seed":[40,38,22,30,0,0,33,23,12],"tipo":"2RU","rank":2,"clase":"DESEMPEÑO","vol":0},{"r":40,"label":"Solicitud/Contrato","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3],"tipo":null,"rank":9,"vol":0},{"r":41,"label":"Share Cetelem","grupo":"","clave":"FI_FI_ParticipacionMarca_RATIO","depto":"FI","kind":"calc","unit":"RATIO","seed":[0.34188,0.339286,0.333333,0.454545,0,0,0.452055,0.338235,0.342857],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":42,"label":"Ventas Teoricas","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"VEH","seed":[67,65,38,38,86,0,27,27,14],"tipo":null,"rank":9,"vol":0},{"r":43,"label":"Cierre de ventas","grupo":"","clave":"AN_AN_ConvAfluenciaVentas_PORC","depto":"AN","kind":"calc","unit":"PORC","seed":[0.228669,0.231317,0.230303,0.228916,0.200466,0,0.148352,0.159763,0.16092],"tipo":"2RU","rank":2,"clase":"DESEMPEÑO","vol":0},{"r":44,"label":"Facturas","grupo":"","clave":"AN_ADM_VentasNetas_VEH","depto":"AN","kind":"input","unit":"VEH","seed":[68,68,32,36,32,15,23,26,12],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":1},{"r":45,"label":"ReporteVentas","grupo":"","clave":"AN_AN_Reporte_VEH","depto":"AN","kind":"input","unit":"VEH","seed":[60,57,28,44,33,0,20,26,12],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":1},{"r":46,"label":"MS","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"PORC","seed":[0.087464,0.078947,0.082596,0.096703,0.083756,0,0.025189,0.018571,0.01662],"tipo":null,"rank":9,"vol":0},{"r":47,"label":"Ticket Prom","grupo":"","clave":"AN_ADM_TicketProm_MXN","depto":"AN","kind":"input","unit":"MXN","seed":[300000,300000,300000,300000,300000,300000,300000,300000,300000],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":48,"label":"Facturacion","grupo":"","clave":"AN_ADM_VentasNetas_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[20400000,20400000,9600000,10800000,9600000,4500000,6900000,7800000,3600000],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":49,"label":"Margen Bruto","grupo":"","clave":"AN_ADM_MargenBruto_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":50,"label":"Utilidad Bruta","grupo":"","clave":"AN_ADM_UtilidadBruta_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[2448000,2448000,1152000,1296000,1152000,540000,828000,936000,432000],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":51,"label":"MOS Cuentas por Pagar Autos","grupo":"","clave":"AN_ADM_SaldosCXPMOS_MES","depto":"AN","kind":"input","unit":"MES","seed":[0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":52,"label":"Saldo Clientes","grupo":"","clave":"AN_ADM_SaldoClientes_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[10200000,10200000,4800000,5400000,4800000,2250000,3450000,3900000,1800000],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":53,"label":"MOS Cuentas por Pagar Autos","grupo":"","clave":"AN_ADM_SaldosVencidosMOS_MES","depto":"AN","kind":"input","unit":"MES","seed":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":54,"label":"Saldo Vencido Cliente","grupo":"","clave":"AN_ADM_SaldoClientesVencidas_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[4080000,4080000,1920000,2160000,1920000,900000,1380000,1560000,720000],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":55,"label":"MOS Autos Nuevos","grupo":"","clave":"AN_ADM_InventarioMOS_MES","depto":"AN","kind":"input","unit":"MES","seed":[1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":56,"label":"Inventario Max Autos","grupo":"","clave":"AN_ADM_InventarioTotal_PZAS","depto":"AN","kind":"calc","unit":"PZAS","seed":[102,102,48,54,48,23,35,39,18],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":57,"label":"Costo Promedio","grupo":"","clave":"AN_ADM_CostoPromInventario_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[264000,264000,264000,264000,264000,264000,264000,264000,264000],"tipo":"5REF","rank":5,"clase":"REFERENCIA","vol":0},{"r":58,"label":"Total Inventario","grupo":"","clave":"AN_ADM_InventarioTotal_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[26928000,26928000,12672000,14256000,12672000,6072000,9240000,10296000,4752000],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":59,"label":"Porcentaje Baja Rotacion","grupo":"","clave":"AN_ADM_InventarioBR_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":60,"label":"Max Inventario Baja Rotacion","grupo":"","clave":"AN_ADM_InventarioBR_VEH","depto":"AN","kind":"calc","unit":"VEH","seed":[20,20,10,11,10,5,7,8,4],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":61,"label":"Max Inventario Baja Rotacion","grupo":"","clave":"AN_ADM_InventarioBR_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[5280000,5280000,2640000,2904000,2640000,1320000,1848000,2112000,1056000],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":62,"label":"Compras de Autos","grupo":"","clave":"AN_ADM_Compras_VEH","depto":"AN","kind":"calc","unit":"VEH","seed":[68,68,32,36,32,15,23,26,12],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":63,"label":"Importe Compras de Autos","grupo":"","clave":"AN_ADM_Compras_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[17952000,17952000,8448000,9504000,8448000,3960000,6072000,6864000,3168000],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":64,"label":"Ventas Seminuevos","grupo":"Autos Seminuevos","clave":"AS_ADM_VentasNetas_VEH","depto":"AS","kind":"calc","unit":"VEH","seed":[8,8,4,4,4,2,3,3,1],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":65,"label":"Porcentaje Seminuevos","grupo":"","clave":null,"depto":null,"kind":"input","unit":"NUM","seed":[0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12],"tipo":null,"rank":9,"vol":0},{"r":66,"label":"Porcentaje TAC","grupo":"","clave":"AS_AS_ConversionVentasTAC_PORC","depto":"AS","kind":"input","unit":"PORC","seed":[0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1],"tipo":"5REF","rank":5,"clase":"CONTROL","vol":0},{"r":67,"label":"Toma a Cuenta","grupo":"","clave":"AS_AS_UnidadesTAC_VEH","depto":"AS","kind":"calc","unit":"VEH","seed":[7,7,3,4,3,2,2,3,1],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":68,"label":"Ticket Prom","grupo":"","clave":"AS_ADM_TicketProm_MXN","depto":"AS","kind":"input","unit":"MXN","seed":[300000,300001,300002,300003,300004,300005,300006,300001,300001],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":69,"label":"Facturacion","grupo":"","clave":"AS_ADM_VentasNetas_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[2400000,2400008,1200008,1200012,1200016,600010,900018,900003,300001],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":70,"label":"Margen Bruto","grupo":"","clave":"AS_ADM_MargenBruto_PORC","depto":"AS","kind":"input","unit":"PORC","seed":[0.18,0.18,0.18,0.18,0.18,0.18,0.18,0.18,0.18],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":71,"label":"Utilidad Bruta","grupo":"","clave":"AS_ADM_UtilidadBruta_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[432000,432001.44,216001.44,216002.16,216002.88,108001.8,162003.24,162000.54,54000.18],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":72,"label":"MOS Cuentas por Pagar Autos","grupo":"","clave":"AS_ADM_SaldosMOS_MES","depto":"AS","kind":"input","unit":"MES","seed":[0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":73,"label":"Saldo Clientes","grupo":"","clave":"AS_ADM_SaldoClientes_FAC","depto":"AS","kind":"calc","unit":"FAC","seed":[1200000,1200004,600004,600006,600008,300005,450009,450001.5,150000.5],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":74,"label":"MOS Saldos Vencidos  Autos","grupo":"","clave":"AS_ADM_SaldosVencidosMOS_MES","depto":"AS","kind":"input","unit":"MES","seed":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":75,"label":"Saldo Vencido Cliente","grupo":"","clave":"AS_ADM_SaldoClientesVencidas_FAC","depto":"AS","kind":"calc","unit":"FAC","seed":[480000,480001.6,240001.6,240002.4,240003.2,120002,180003.6,180000.6,60000.2],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":76,"label":"MOS Autos Nuevos","grupo":"","clave":"AS_ADM_InventarioMOS_MES","depto":"AS","kind":"input","unit":"MES","seed":[1.5,2.5,3.5,4.5,5.5,6.5,7.5,2.5,2.5],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":77,"label":"Inventario Max Autos","grupo":"","clave":"AS_ADM_InventarioTotal_PZAS","depto":"AS","kind":"calc","unit":"PZAS","seed":[12,20,14,18,22,13,23,8,3],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":78,"label":"Costo Promedio","grupo":"","clave":"AS_ADM_CostoPromInventario_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[246000.0,246000.82,246001.64,246002.46,246003.28,246004.1,246004.92,246000.82,246000.82],"tipo":"5REF","rank":5,"clase":"REFERENCIA","vol":0},{"r":79,"label":"Total Inventario","grupo":"","clave":"AS_ADM_InventarioTotal_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[2952000.0,4920016.4,3444022.96,4428044.28,5412072.16,3198053.3,5658113.16,1968006.56,738002.46],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":80,"label":"Porcentaje Baja Rotacion","grupo":"","clave":"AS_ADM_InventarioBR_PORC","depto":"AS","kind":"input","unit":"PORC","seed":[0.2,1.2,2.2,3.2,4.2,5.2,6.2,1.2,1.2],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":81,"label":"Max Inventario Baja Rotacion","grupo":"","clave":"AS_ADM_InventarioBR_VEH","depto":"AS","kind":"calc","unit":"VEH","seed":[2,24,31,58,92,68,143,10,4],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":82,"label":"Max Inventario Baja Rotacion","grupo":"","clave":"AS_ADM_InventarioBR_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[492000.0,5904019.68,7626050.84,2,22632301.76,16728278.8,35178703.56,2460008.2,984003.28],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":83,"label":"Compras de Autos","grupo":"","clave":"AS_ADM_Compras_VEH","depto":"AS","kind":"calc","unit":"VEH","seed":[8,8,4,4,4,2,3,3,1],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":84,"label":"Importe Compras de Autos","grupo":"","clave":"AS_ADM_Compras_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[1968000.0,1968006.56,984006.56,984009.84,984013.12,492008.2,738014.76,738002.46,246000.82],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0}],"Posventa":[{"r":4,"label":"UIO","grupo":"Mercado","clave":"SE_SE_UIO_VEH","depto":"SE","kind":"input","unit":"VEH","seed":[430,435,168,196,90,55,210,50,50],"tipo":"5REF","rank":5,"clase":"REFERENCIA","vol":1},{"r":5,"label":"Factura/Industria","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"PORC","seed":[0.626822,0.602493,0.495575,0.430769,0.228426,0.241228,0.264484,0.035714,0.069252],"tipo":null,"rank":9,"vol":0},{"r":6,"label":"Contactos","grupo":"BDC","clave":"AC_AC_ProspectosServicio_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[409,413,151,186,86,52,200,48,48],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":7,"label":"Conversion a Contacto","grupo":"","clave":null,"depto":"AC","kind":"input","unit":"NUM","seed":[0.95,0.95,0.9,0.95,0.95,0.95,0.95,0.95,0.95],"tipo":null,"rank":9,"vol":0},{"r":8,"label":"Citas Agendadas","grupo":"","clave":null,"depto":"AC","kind":"calc","unit":"CLI","seed":[409,413,151,186,86,52,200,48,48],"tipo":null,"rank":9,"vol":0},{"r":9,"label":"Conversión a Citas","grupo":"","clave":null,"depto":"AC","kind":"input","unit":"PORC","seed":[1,1,1,1,1,1,1,1,1],"tipo":null,"rank":9,"vol":0},{"r":10,"label":"Citas Asistidas","grupo":"","clave":"SE_SE_CitasTaller_CLI","depto":"SE","kind":"calc","unit":"CLI","seed":[409,413,151,186,86,52,200,48,48],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":11,"label":"","grupo":"","clave":null,"depto":"AC","kind":"input","unit":"RATIO","seed":[1,1,1,1,1,1,1,1,1],"tipo":null,"rank":9,"vol":0},{"r":12,"label":"Retencion de Clientes","grupo":"","clave":"SE_DIR_RetencionClientes_PORC","depto":"SE","kind":"calc","unit":"PORC","seed":[0.951163,0.949425,0.89881,0.94898,0.955556,0.945455,0.952381,0.96,0.96],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":13,"label":"Ordenes de Mantenimiento","grupo":"Mantenimiento (MI)","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[409,413,151,186,86,52,200,48,48],"tipo":null,"rank":9,"vol":0},{"r":14,"label":"Ratio MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"RATIO","seed":[1,1,1,1,1,1,1,1,1],"tipo":null,"rank":9,"vol":0},{"r":15,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[1517,1517,1517,2065.08,1517,1517,1517,1517,1517],"tipo":null,"rank":9,"vol":0},{"r":16,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.52,0.52,0.52,0.54,0.52,0.52,0.52,0.52,0.52],"tipo":null,"rank":9,"vol":0},{"r":17,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[620453,626521,229067,384104.88,130462,78884,303400,72816,72816],"tipo":null,"rank":9,"vol":0},{"r":18,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[322635.56,325790.92,119114.84,207416.6352,67840.24,41019.68,157768,37864.32,37864.32],"tipo":null,"rank":9,"vol":0},{"r":19,"label":"Ordenes Públicas","grupo":"Órdenes Públicas (PU)","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[368,363,113,154,65,39,100,24,24],"tipo":null,"rank":9,"vol":0},{"r":20,"label":"Ratio PU","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"RATIO","seed":[0.9,0.88,0.75,0.83,0.75,0.75,0.5,0.5,0.5],"tipo":null,"rank":9,"vol":0},{"r":21,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[2580.32,2580.32,2380,3000,2380,2380.32,2580.32,2580.32,2580.32],"tipo":null,"rank":9,"vol":0},{"r":22,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.5,0.5,0.46,0.55,0.45,0.455271,0.55,0.55,0.55],"tipo":null,"rank":9,"vol":0},{"r":23,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[949557.76,936656.16,268940,462000,154700,92832.48,258032.0,61927.68,61927.68],"tipo":null,"rank":9,"vol":0},{"r":24,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[474778.88,468328.08,123712.4,254100.0,69615,42263.91,141917.6,34060.224,34060.224],"tipo":null,"rank":9,"vol":0},{"r":25,"label":"Ordenes de Garantias","grupo":"Garantías (GA)","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[103.886,82.6,22.65,26.97,38.7,13.208,30,7.2,7.2],"tipo":null,"rank":9,"vol":0},{"r":26,"label":"Ratio GA","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"RATIO","seed":[0.254,0.2,0.15,0.145,0.45,0.254,0.15,0.15,0.15],"tipo":null,"rank":9,"vol":0},{"r":27,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[5598.403846,5584.337349,6918.823192,5829.703704,4671.468654,4671.468654,5829.703704,5829.703704,5829.703704],"tipo":null,"rank":9,"vol":0},{"r":28,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.22,0.07,0.19,0.19,0.185488,0.22,0.19,0.19,0.19],"tipo":null,"rank":9,"vol":0},{"r":29,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[581595.781962,461266.26506,156711.345304,157227.108889,180785.836904,61700.75798,174891.111111,41973.866667,41973.866667],"tipo":null,"rank":9,"vol":0},{"r":30,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[127951.072032,32288.638554,29775.155608,29873.150689,33533.661635,13574.166756,33229.311111,7975.034667,7975.034667],"tipo":null,"rank":9,"vol":0},{"r":31,"label":"Ordenes de HYP","grupo":"HYP","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[25,25,9,10,5,3,4,1,1],"tipo":null,"rank":9,"vol":0},{"r":32,"label":"Ratio HYP","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"RATIO","seed":[0.06,0.06,0.06,0.055,0.06,0.06,0.02,0.02,0.02],"tipo":null,"rank":9,"vol":0},{"r":33,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[31960,31960,31960,33266.1,31960,31960,33266.1,33266.1,33266.1],"tipo":null,"rank":9,"vol":0},{"r":34,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.4,0.3,0.3,0.3,0.4,0.4,0.4,0.4,0.4],"tipo":null,"rank":9,"vol":0},{"r":35,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[799000,799000,287640,332661,159800,95880,133064.4,33266.1,33266.1],"tipo":null,"rank":9,"vol":0},{"r":36,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[319600,239700,86292,99798.3,63920,38352,53225.76,13306.44,13306.44],"tipo":null,"rank":9,"vol":0},{"r":37,"label":"Daños Origen","grupo":"Daños Origen (DO)","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[30,35,4,13,4,1,4,1,1],"tipo":null,"rank":9,"vol":0},{"r":38,"label":"Ratio DO","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"RATIO","seed":[0.073,0.085,0.028,0.068,0.046784,0.019139,0.02,0.02,0.02],"tipo":null,"rank":9,"vol":0},{"r":39,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[20578,20578,20578,11153.846154,20578,20578,11153.846154,11153.846154,11153.846154],"tipo":null,"rank":9,"vol":0},{"r":40,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.88,0.88,0.88,0.4,0.88,0.88,0.88,0.88,0.88],"tipo":null,"rank":9,"vol":0},{"r":41,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[617340,720230,82312,145000.0,82312,20578,44615.384615,11153.846154,11153.846154],"tipo":null,"rank":9,"vol":0},{"r":42,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[543259.2,633802.4,72434.56,58000.0,72434.56,18108.64,39261.538462,9815.384615,9815.384615],"tipo":null,"rank":9,"vol":0},{"r":43,"label":"Ordenes PDI","grupo":"PDI","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[68,68,32,36,32,15,23,26,12],"tipo":null,"rank":9,"vol":0},{"r":44,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[500,500,500,500,500,500,500,500,500],"tipo":null,"rank":9,"vol":0},{"r":45,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.88,0.88,0.88,0.88,0.88,0.88,0.88,0.88,0.88],"tipo":null,"rank":9,"vol":0},{"r":46,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[34000,34000,16000,18000,16000,7500,11500,13000,6000],"tipo":null,"rank":9,"vol":0},{"r":47,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[29920,29920,14080,15840,14080,6600,10120,11440,5280],"tipo":null,"rank":9,"vol":0},{"r":48,"label":"Ordenes Recibidas","grupo":"Totales Servicio","clave":"SE_SE_OrdenesRecibidas_ORD","depto":"SE","kind":"calc","unit":"ORD","seed":[1003.886,986.6,331.65,425.97,230.7,123.208,361,107.2,93.2],"tipo":"4AR","rank":4,"clase":"REFERENCIA","vol":0},{"r":49,"label":"Dias Habiles","grupo":"","clave":null,"depto":"ADM","kind":"input","unit":"DIAS","seed":[24,24,24,24,24,24,24,24,24],"tipo":null,"rank":9,"vol":0},{"r":50,"label":"Entradas Diarias","grupo":"","clave":"SE_SE_EntradasDiarias_ORD","depto":"SE","kind":"calc","unit":"ORD","seed":[41.828583,41.108333,13.81875,17.74875,9.6125,5.133667,15.041667,4.466667,3.883333],"tipo":"3EM","rank":3,"clase":"NULL","vol":0},{"r":51,"label":"Ticket Prom Total","grupo":"","clave":"SE_ADM_TicketProm_MXN","depto":"SE","kind":"calc","unit":"MXN","seed":[3588.00356,3626.265381,3137.857215,3519.010702,3138.534187,2900.584686,2563.719933,2184.118403,2437.097562],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":52,"label":"Margen Bruto","grupo":"","clave":"SE_ADM_MargenBruto_PORC","depto":"SE","kind":"calc","unit":"PORC","seed":[0.504767,0.483507,0.428002,0.44365,0.443918,0.44748,0.470579,0.488864,0.47681],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":53,"label":"Ventas Totales","grupo":"","clave":"SE_ADM_VentasNetas_MXN","depto":"SE","kind":"calc","unit":"MXN","seed":[3601946.541962,3577673.42506,1040670.345304,1498992.988889,724059.836904,357375.23798,925502.895726,234137.492821,227137.492821],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":54,"label":"Utilidad Bruta MI","grupo":"","clave":"SE_ADM_UtilidadBruta_MXN","depto":"SE","kind":"calc","unit":"MXN","seed":[1818144.712032,1729830.038554,445408.955608,665028.085889,321423.461635,159918.396756,435522.209573,114461.403282,108301.403282],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":55,"label":"Máximo Saldo Clientes","grupo":"Saldos Servicio","clave":"SE_ADM_SaldoClientes_MXN","depto":"SE","kind":"calc","unit":"MXN","seed":[1080583.962588,1073302.027518,312201.103591,449697.896667,217217.951071,107212.571394,277650.868718,70241.247846,68141.247846],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":56,"label":"MOS Saldo Cliente","grupo":"","clave":"SE_ADM_SaldosMOS_MES","depto":"SE","kind":"input","unit":"MES","seed":[0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":57,"label":"Máximo Saldo Vencido","grupo":"","clave":"SE_ADM_SaldoClientesVencidas_MXN","depto":"SE","kind":"calc","unit":"MXN","seed":[540291.981294,536651.013759,156100.551796,224848.948333,108608.975536,53606.285697,138825.434359,35120.623923,34070.623923],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":58,"label":"MOS Saldo Vencido","grupo":"","clave":"SE_ADM_SaldosVencidosMOS_MES","depto":"SE","kind":"input","unit":"MES","seed":[0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":59,"label":"% sobre Ventas Servicio","grupo":"Refacciones - Servicio","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.572988,0.578635,0.690807,0.582141,0.534343,0.549842,0.457143,0.457143,0.457143],"tipo":null,"rank":9,"vol":0},{"r":60,"label":"Ventas Refacciones Servicio","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[2063871.142734,2070166.509131,718902.273742,872624.977549,386896.223617,196500.041531,423087.038046,107034.282432,103834.282432],"tipo":null,"rank":9,"vol":0},{"r":61,"label":"Costo Refacciones Servicio","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[825548.457094,724558.278196,251615.79581,305418.742142,135413.678266,68775.014536,148080.463316,37461.998851,36341.998851],"tipo":null,"rank":9,"vol":0},{"r":62,"label":"Margen Refacciones Servicio","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.4,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35],"tipo":null,"rank":9,"vol":0},{"r":64,"label":"% sobre Ventas Servicio","grupo":"","clave":null,"depto":"RE","kind":"input","unit":"PORC","seed":[0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01],"tipo":null,"rank":9,"vol":0},{"r":65,"label":"Ventas Refacciones Mostrador","grupo":"Refacciones - Mostrador","clave":"RE_ADM_VentasNetas_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[36019.46542,35776.734251,10406.703453,14989.929889,7240.598369,3573.75238,9255.028957,2341.374928,2271.374928],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":66,"label":"Costo Refacciones Mostrado","grupo":"","clave":null,"depto":"RE","kind":"calc","unit":"MXN","seed":[14407.786168,14310.6937,4162.681381,5995.971956,2896.239348,1429.500952,3702.011583,936.549971,908.549971],"tipo":null,"rank":9,"vol":0},{"r":67,"label":"Margen Refacciones Mostrador","grupo":"","clave":"RE_ADM_MargenBruto_PORC","depto":"RE","kind":"input","unit":"PORC","seed":[0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":69,"label":"Total Ventas Refacciones","grupo":"Refacciones - Total","clave":"RE_RE_ConsumoNeto_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[2099890.608153,2105943.243382,729308.977195,887614.907438,394136.821986,200073.793911,432342.067004,109375.65736,106105.65736],"tipo":"3EM","rank":3,"clase":"NULL","vol":0},{"r":70,"label":"Total Costo Refacciones","grupo":"","clave":"RE_RE_CostoConsumoNeto_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[839956.243261,738868.971896,255778.477191,311414.714098,138309.917613,70204.515488,151782.474899,38398.548823,37250.548823],"tipo":"3EM","rank":3,"clase":"NULL","vol":0},{"r":71,"label":"Margen Refacciones","grupo":"","clave":null,"depto":"RE","kind":"calc","unit":"PORC","seed":[0.4,0.350849,0.350713,0.350844,0.350919,0.350893,0.35107,0.35107,0.35107],"tipo":null,"rank":9,"vol":0},{"r":72,"label":"Utilidad Bruta Refacciones","grupo":"","clave":null,"depto":"RE","kind":"calc","unit":"MXN","seed":[1259934.364892,1367074.271485,473530.500004,576200.19334,255826.904372,129869.278423,280559.592105,70977.108538,68855.108538],"tipo":null,"rank":9,"vol":0},{"r":73,"label":"Inventario Inicial","grupo":"Inventario Refacciones","clave":null,"depto":"RE","kind":"calc","unit":"MXN","seed":[825548.457094,724558.278196,251615.79581,305418.742142,135413.678266,68775.014536,148080.463316,37461.998851,36341.998851],"tipo":null,"rank":9,"vol":0},{"r":74,"label":"MOS Refacciones","grupo":"","clave":"RE_ADM_InventarioMOS_MES","depto":"RE","kind":"input","unit":"MES","seed":[1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":75,"label":"Inventario Máximo","grupo":"","clave":"RE_ADM_InventarioTotal_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[1259934.364892,1108303.457844,383667.715786,467122.071146,207464.87642,105306.773232,227673.712349,57597.823234,55875.823234],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":76,"label":"Máximo Compras","grupo":"","clave":"RE_ADM_Compras_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[1274342.15106,1122614.151544,387830.397168,473118.043102,210361.115768,106736.274184,231375.723932,58534.373205,56784.373205],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":77,"label":"Obsoleto sobre Costo Venta PORC","grupo":"","clave":"RE_RE_RefaccionesObsoletas_PORC","depto":"RE","kind":"input","unit":"PORC","seed":[0.17,0.17,0.17,0.17,0.17,0.17,0.17,0.17,0.17],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":78,"label":"Máximo Obsoleto MXN","grupo":"","clave":"RE_ADM_InventarioBR_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[142792.561354,125607.725222,43482.341122,52940.501397,23512.685994,11934.767633,25803.020733,6527.7533,6332.5933],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":79,"label":"Ordenes Criticas sonbre Recibidas PORC","grupo":"Órdenes Críticas","clave":"SE_SE_PorOrdenesCriticas_PORC","depto":"SE","kind":"input","unit":"PORC","seed":[0.03,0.03,0.03,0.03,0.03,0.03,0.03,0.03,0.03],"tipo":"2RU","rank":2,"clase":"CONTROL","vol":0},{"r":80,"label":"Máximo Ordenes Criticas ORD","grupo":"","clave":"SE_SE_OrdenesCriticas_ORD","depto":"SE","kind":"calc","unit":"ORD","seed":[30.11658,29.598,9.9495,12.7791,6.921,3.69624,10.83,3.216,2.796],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":81,"label":"Estadia Ordenes","grupo":"","clave":"SE_SE_Estadia_DIAS","depto":"SE","kind":"input","unit":"DIAS","seed":[2,2,2,2,2,2,2,2,2],"tipo":"3EM","rank":3,"clase":"NULL","vol":0},{"r":82,"label":"NPS Posventa","grupo":"Experiencia Cliente","clave":"DIR_DIR_NPS_CALIF","depto":"DIR","kind":"input","unit":"CALIF","seed":[90,90,90,90,90,90,90,90,90],"tipo":"3EM","rank":3,"clase":"PERCEPCION","vol":0},{"r":83,"label":"CSI Posventa","grupo":"","clave":"DIR_DIR_ExperienciaCliente_CALIF","depto":"DIR","kind":"input","unit":"CALIF","seed":[94,94,94,94,94,94,94,94,94],"tipo":"4AR","rank":4,"clase":"PERCEPCION","vol":0},{"r":85,"label":"Máximo Saldo Clientes","grupo":"Saldos Refacciones","clave":"RE_ADM_SaldoClientes_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[10805.839626,10733.020275,3122.011036,4496.978967,2172.179511,1072.125714,2776.508687,702.412478,681.412478],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":86,"label":"MOS Saldo Cliente","grupo":"","clave":"RE_ADM_SaldosMOS_MES","depto":"RE","kind":"input","unit":"MES","seed":[0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":87,"label":"Máximo Saldo Vencido","grupo":"","clave":"RE_ADM_SaldoClientesVencidas_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[5402.919813,5366.510138,1561.005518,2248.489483,1086.089755,536.062857,1388.254344,351.206239,340.706239],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":88,"label":"MOS Saldo Vencido","grupo":"","clave":"RE_ADM_SaldosVencidosMOS_MES","depto":"RE","kind":"input","unit":"MES","seed":[0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0}],"_sections":{"Ventas":[{"t":"Mercado y Participación","i":"ti-chart-pie","rows":[4,5,6,7],"sum":[4,5]},{"t":"Atracción de Clientes","i":"ti-magnet","rows":[8,9,10,11,12,13,14,15,16,17,18,19,20,21],"sum":[14,18,20]},{"t":"Citas (BDC)","i":"ti-calendar-event","rows":[22,23,24,25,26,27,28,29,30],"sum":[22,26]},{"t":"Afluencia y Conversión","i":"ti-users-group","rows":[31,32,33,34,35,36,37,38,39,40,41,42,43],"sum":[31,35,39,43]},{"t":"Venta y Facturación · Nuevos","i":"ti-receipt","rows":[44,45,46,47,48,49,50],"sum":[44,48,50]},{"t":"Saldos e Inventario · Nuevos","i":"ti-building-warehouse","rows":[51,52,53,54,55,56,57,58,59,60,61,62,63],"sum":[58,52]},{"t":"Autos Seminuevos","i":"ti-car","rows":[64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84],"sum":[64,69,71]}],"Posventa":[{"t":"Mercado (UIO)","i":"ti-chart-pie","rows":[4,5],"sum":[4]},{"t":"Atracción y Retención","i":"ti-magnet","rows":[6,7,8,9,10,11,12],"sum":[6,10,12]},{"t":"Mantenimiento (MI)","i":"ti-tool","rows":[13,14,15,16,17,18],"sum":[13,17,18]},{"t":"Órdenes Públicas (PU)","i":"ti-tools","rows":[19,20,21,22,23,24],"sum":[19,23]},{"t":"Garantías (GA)","i":"ti-shield-check","rows":[25,26,27,28,29,30],"sum":[25,29]},{"t":"Hojalatería y Pintura (HYP)","i":"ti-spray","rows":[31,32,33,34,35,36],"sum":[31,35]},{"t":"Daños Origen (DO)","i":"ti-alert-triangle","rows":[37,38,39,40,41,42],"sum":[37,41]},{"t":"PDI","i":"ti-clipboard-check","rows":[43,44,45,46,47],"sum":[43,46]},{"t":"Totales Servicio","i":"ti-sum","rows":[48,49,50,51,52,53,54],"sum":[48,53,54]},{"t":"Saldos Servicio","i":"ti-cash","rows":[55,56,57,58],"sum":[55]},{"t":"Refacciones","i":"ti-packages","rows":[59,60,61,62,64,65,66,67,69,70,71,72],"sum":[69,70,72]},{"t":"Inventario Refacciones","i":"ti-building-warehouse","rows":[73,74,75,76,77,78],"sum":[75,76,78]},{"t":"Órdenes Críticas","i":"ti-urgent","rows":[79,80,81],"sum":[80,81]},{"t":"Experiencia Cliente","i":"ti-mood-smile","rows":[82,83],"sum":[82,83]},{"t":"Saldos Refacciones","i":"ti-cash","rows":[85,86,87,88],"sum":[85]}]},"_tipoMeta":{"1ME":{"n":"Meta","c":"meta"},"2RU":{"n":"Rumbo","c":"rumbo"},"3EM":{"n":"Empuje","c":"empuje"},"4AR":{"n":"Arranque","c":"arranque"},"5REF":{"n":"Referencia","c":"refer"}},"_crmConsolida":{"host":8,"from":13,"suma":[8,10,12,14,16,18,20,22,24,26,31,35,37,39],"peso":{"27":14,"28":14,"32":31,"33":31,"34":31,"36":31,"41":37,"43":31}}};
+const MODEL = {"Ventas":[{"r":4,"label":"Industria Total","grupo":"Mercado","clave":"AN_AN_VentasIndustria_VEH","depto":"AN","kind":"input","unit":"VEH","seed":[430,435,168,210,113,55,210,800,435],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":1},{"r":5,"label":"MS Total","grupo":"","clave":"AN_AN_ParticipacionMercado_PORC","depto":"AN","kind":"calc","unit":"PORC","seed":[0.15814,0.156322,0.190476,0.171429,0.283186,0.272727,0.109524,0.0325,0.027586],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":6,"label":"Industria Comp.","grupo":"","clave":"AN_AN_VentasCompetitiva_VEH","depto":"AN","kind":"input","unit":"VEH","seed":[686,722,339,455,394,228,794,1400,722],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":1},{"r":7,"label":"MS Competitivo","grupo":"","clave":null,"depto":"AN","kind":"calc","unit":"PORC","seed":[0.099125,0.094183,0.094395,0.079121,0.081218,0,0.028967,0.018571,0.01662],"tipo":null,"rank":9,"vol":0},{"r":8,"label":"LeadMarca 65%","grupo":"Atracción de Clientes","clave":"AC_AC_ProspectosMarca_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[412,433,339,273,435,0,238,238,123],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":9,"label":"Industria/Leads Marca","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.6,0.6,1,0.6,0.7,0,0.3,0.17,0.17],"tipo":null,"rank":9,"vol":0},{"r":10,"label":"LeadsMeta 82%","grupo":"","clave":"AC_AC_ProspectosADC_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[549,578,271,364,498,0,159,451,232],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":11,"label":"Industria/LeadsMeta","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.8,0.8,0.8,0.8,0.8,0,0.2,0.322,0.322],"tipo":null,"rank":9,"vol":0},{"r":12,"label":"LeadsSeminuevos","grupo":"","clave":"AC_AC_ProspectosSeminuevos_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[0,0,0,0,0,0,0,0,0],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":13,"label":"Industria/LeadsSeminuevos","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0,0,0,0,0,0,0,0,0],"tipo":null,"rank":9,"vol":0},{"r":14,"label":"Leads Digitales","grupo":"","clave":"AC_AC_ProspectosDigitales_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[961,1011,610,637,933,0,397,689,355],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":15,"label":"Industria/Leads Digitales","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"RATIO","seed":[1.400875,1.400277,1.79941,1.4,2.36802,0,0.5,0.492143,0.49169],"tipo":null,"rank":9,"vol":0},{"r":16,"label":"Costo Prom Leads","grupo":"","clave":"AC_AC_ProspectosCostoProm_CLI","depto":"AC","kind":"input","unit":"CLI","seed":[85,85,85,85,85,85,85,85,85],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":1},{"r":17,"label":"Presupuesto Necesario","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"MXN","seed":[81685,85935,51850,54145,79305,0,33745,58565,30175],"tipo":null,"rank":9,"vol":0},{"r":18,"label":"Prospeccion 53%","grupo":"","clave":"AC_AC_ProspectosAsesores_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[103,361,339,228,311,0,238,154,79],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":19,"label":"Industria/Prospección","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.15,0.5,1,0.5,0.5,0.53,0.3,0.11,0.11],"tipo":null,"rank":9,"vol":0},{"r":20,"label":"Piso 17%","grupo":"","clave":"AC_AC_Piso_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[110,116,47,55,93,0,95,70,36],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":21,"label":"Industria/Piso","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.16,0.16,0.14,0.12,0.15,0.12,0.12,0.05,0.05],"tipo":null,"rank":9,"vol":0},{"r":22,"label":"Citas Prospección","grupo":"BDC","clave":"AN_AN_CitasProspeccion_CLI","depto":"AN","kind":"calc","unit":"CLI","seed":[77,54,51,41,233,0,43,23,12],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":23,"label":"Prospeccion/Cita","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.75,0.15,0.15,0.18,0.75,0.75,0.18,0.15,0.15],"tipo":null,"rank":9,"vol":0},{"r":24,"label":"Citas Agendadas Digital","grupo":"","clave":"BDC_BDC_CitasAgendadas_CLI","depto":"BDC","kind":"calc","unit":"CLI","seed":[192,202,122,127,187,0,79,138,71],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":25,"label":"Ratio Lead/Cita","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"tipo":null,"rank":9,"vol":0},{"r":26,"label":"Citas Asistidas Digital","grupo":"","clave":"BDC_BDC_CitasAsistidas_CLI","depto":"BDC","kind":"calc","unit":"CLI","seed":[106,111,67,70,103,0,44,76,39],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":27,"label":"Ratio Lead/Cita","grupo":"","clave":"BDC_BDC_ConversionCitas_PORC","depto":"BDC","kind":"input","unit":"PORC","seed":[0.11,0.11,0.11,0.11,0.11,0.11,0.11,0.11,0.11],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":28,"label":"Tiempo de Respuesta a Contactos","grupo":"","clave":"BDC_BDC_TiempoRespuesta_MIN","depto":"BDC","kind":"input","unit":"MIN","seed":[3,3,3,3,3,3,3,3,3],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":29,"label":"Citas Seminuevos","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"CLI","seed":[0,0,0,0,0,0,0,0,0],"tipo":null,"rank":9,"vol":0},{"r":30,"label":"Ratio Lead/Cita","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.12,0.2,0.12,0.12,0.12,0.12,0.12,0.2,0.2],"tipo":null,"rank":9,"vol":0},{"r":31,"label":"Afluencia","grupo":"Autos Nuevos","clave":"AC_AC_Afluencia_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[293,281,165,166,429,0,182,169,87],"tipo":"2RU","rank":2,"clase":"DESEMPEÑO","vol":0},{"r":32,"label":"Conversión Citas a Ventas","grupo":"","clave":"AN_AN_ConvCitasVentas_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.23,0.23,0.23,0.23,0.2,0,0.15,0.16,0.16],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":33,"label":"Conversion Piso a Ventas","grupo":"","clave":"AN_AN_ConvPisoVentas_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.23,0.23,0.23,0.23,0.2,0,0.15,0.16,0.16],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":34,"label":"Conversion Prospeccíon a Ventas","grupo":"","clave":"AN_AN_ConvProspeccionVentas_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.23,0.23,0.23,0.23,0.2,0,0.15,0.16,0.16],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":35,"label":"Demos","grupo":"","clave":"AN_AN_Demos_CLI","depto":"AN","kind":"calc","unit":"CLI","seed":[117,112,66,66,172,0,73,68,35],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":36,"label":"Afluencia/Demos","grupo":"","clave":"AN_AN_ConvProspectoDemo_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.4,0.4,0.4,0.4,0.4,0.3,0.4,0.4,0.4],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":37,"label":"Solictudes de Credito","grupo":"","clave":"FI_FI_FinanciamientoSolicitudes_CLI","depto":"FI","kind":"calc","unit":"CLI","seed":[132,126,74,100,0,0,109,76,39],"tipo":"2RU","rank":2,"clase":"DESEMPEÑO","vol":0},{"r":38,"label":"Afluencia/Solicitud","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.45,0.45,0.45,0.6,0.45,0.45,0.6,0.45,0.45],"tipo":null,"rank":9,"vol":0},{"r":39,"label":"Contratos","grupo":"","clave":"FI_FI_Contratos_CLI","depto":"FI","kind":"calc","unit":"CLI","seed":[40,38,22,30,0,0,33,23,12],"tipo":"2RU","rank":2,"clase":"DESEMPEÑO","vol":0},{"r":40,"label":"Solicitud/Contrato","grupo":"","clave":null,"depto":null,"kind":"input","unit":"RATIO","seed":[0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3],"tipo":null,"rank":9,"vol":0},{"r":41,"label":"Share Cetelem","grupo":"","clave":"FI_FI_ParticipacionMarca_RATIO","depto":"FI","kind":"calc","unit":"RATIO","seed":[0.34188,0.339286,0.333333,0.454545,0,0,0.452055,0.338235,0.342857],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":42,"label":"Ventas Teoricas","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"VEH","seed":[67,65,38,38,86,0,27,27,14],"tipo":null,"rank":9,"vol":0},{"r":43,"label":"Cierre de ventas","grupo":"","clave":"AN_AN_ConvAfluenciaVentas_PORC","depto":"AN","kind":"calc","unit":"PORC","seed":[0.228669,0.231317,0.230303,0.228916,0.200466,0,0.148352,0.159763,0.16092],"tipo":"2RU","rank":2,"clase":"DESEMPEÑO","vol":0},{"r":44,"label":"Facturas","grupo":"","clave":"AN_ADM_VentasNetas_VEH","depto":"AN","kind":"input","unit":"VEH","seed":[68,68,32,36,32,15,23,26,12],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":1},{"r":103,"label":"Ventas Cerradas","grupo":"","clave":"AN_AN_VentasCerradas_CLI","depto":"AN","kind":"calc","unit":"CLI","seed":[68,68,32,36,32,15,23,26,12],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":45,"label":"ReporteVentas","grupo":"","clave":"AN_AN_Reporte_VEH","depto":"AN","kind":"input","unit":"VEH","seed":[60,57,28,44,33,0,20,26,12],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":1},{"r":46,"label":"MS","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"PORC","seed":[0.087464,0.078947,0.082596,0.096703,0.083756,0,0.025189,0.018571,0.01662],"tipo":null,"rank":9,"vol":0},{"r":47,"label":"Ticket Prom","grupo":"","clave":"AN_ADM_TicketProm_MXN","depto":"AN","kind":"input","unit":"MXN","seed":[300000,300000,300000,300000,300000,300000,300000,300000,300000],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":48,"label":"Facturacion","grupo":"","clave":"AN_ADM_VentasNetas_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[20400000,20400000,9600000,10800000,9600000,4500000,6900000,7800000,3600000],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":49,"label":"Margen Bruto","grupo":"","clave":"AN_ADM_MargenBruto_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":50,"label":"Utilidad Bruta","grupo":"","clave":"AN_ADM_UtilidadBruta_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[2448000,2448000,1152000,1296000,1152000,540000,828000,936000,432000],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":51,"label":"MOS Cuentas por Pagar Autos","grupo":"","clave":"AN_ADM_SaldosMOS_MES","depto":"AN","kind":"input","unit":"MES","seed":[0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":52,"label":"Saldo Clientes","grupo":"","clave":"AN_ADM_SaldoClientes_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[10200000,10200000,4800000,5400000,4800000,2250000,3450000,3900000,1800000],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":53,"label":"MOS Cuentas por Pagar Autos","grupo":"","clave":"AN_ADM_SaldosVencidosMOS_MES","depto":"AN","kind":"input","unit":"MES","seed":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":54,"label":"Saldo Vencido Cliente","grupo":"","clave":"AN_ADM_SaldoClientesVencidas_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[4080000,4080000,1920000,2160000,1920000,900000,1380000,1560000,720000],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":55,"label":"MOS Autos Nuevos","grupo":"","clave":"AN_ADM_InventarioMOS_MES","depto":"AN","kind":"input","unit":"MES","seed":[1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":56,"label":"Inventario Max Autos","grupo":"","clave":"AN_ADM_InventarioTotal_PZAS","depto":"AN","kind":"calc","unit":"PZAS","seed":[102,102,48,54,48,23,35,39,18],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":57,"label":"Costo Promedio","grupo":"","clave":"AN_ADM_CostoPromInventario_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[264000,264000,264000,264000,264000,264000,264000,264000,264000],"tipo":"5REF","rank":5,"clase":"REFERENCIA","vol":0},{"r":58,"label":"Total Inventario","grupo":"","clave":"AN_ADM_InventarioTotal_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[26928000,26928000,12672000,14256000,12672000,6072000,9240000,10296000,4752000],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":59,"label":"Porcentaje Baja Rotacion","grupo":"","clave":"AN_ADM_InventarioBR_PORC","depto":"AN","kind":"input","unit":"PORC","seed":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":60,"label":"Max Inventario Baja Rotacion","grupo":"","clave":"AN_ADM_InventarioBR_VEH","depto":"AN","kind":"calc","unit":"VEH","seed":[20,20,10,11,10,5,7,8,4],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":61,"label":"Max Inventario Baja Rotacion","grupo":"","clave":"AN_ADM_InventarioBR_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[5280000,5280000,2640000,2904000,2640000,1320000,1848000,2112000,1056000],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":62,"label":"Compras de Autos","grupo":"","clave":"AN_ADM_Compras_VEH","depto":"AN","kind":"calc","unit":"VEH","seed":[68,68,32,36,32,15,23,26,12],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":63,"label":"Importe Compras de Autos","grupo":"","clave":"AN_ADM_Compras_MXN","depto":"AN","kind":"calc","unit":"MXN","seed":[17952000,17952000,8448000,9504000,8448000,3960000,6072000,6864000,3168000],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":64,"label":"Ventas Seminuevos","grupo":"Autos Seminuevos","clave":"AS_ADM_VentasNetas_VEH","depto":"AS","kind":"calc","unit":"VEH","seed":[8,8,4,4,4,2,3,3,1],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":65,"label":"Porcentaje Seminuevos","grupo":"","clave":null,"depto":null,"kind":"input","unit":"NUM","seed":[0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12,0.12],"tipo":null,"rank":9,"vol":0},{"r":66,"label":"Porcentaje TAC","grupo":"","clave":"AS_AS_ConversionVentasTAC_PORC","depto":"AS","kind":"input","unit":"PORC","seed":[0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1,0.1],"tipo":"5REF","rank":5,"clase":"CONTROL","vol":0},{"r":67,"label":"Toma a Cuenta","grupo":"","clave":"AS_AS_UnidadesTAC_VEH","depto":"AS","kind":"calc","unit":"VEH","seed":[7,7,3,4,3,2,2,3,1],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":68,"label":"Ticket Prom","grupo":"","clave":"AS_ADM_TicketProm_MXN","depto":"AS","kind":"input","unit":"MXN","seed":[300000,300001,300002,300003,300004,300005,300006,300001,300001],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":69,"label":"Facturacion","grupo":"","clave":"AS_ADM_VentasNetas_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[2400000,2400008,1200008,1200012,1200016,600010,900018,900003,300001],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":70,"label":"Margen Bruto","grupo":"","clave":"AS_ADM_MargenBruto_PORC","depto":"AS","kind":"input","unit":"PORC","seed":[0.18,0.18,0.18,0.18,0.18,0.18,0.18,0.18,0.18],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":71,"label":"Utilidad Bruta","grupo":"","clave":"AS_ADM_UtilidadBruta_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[432000,432001.44,216001.44,216002.16,216002.88,108001.8,162003.24,162000.54,54000.18],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":72,"label":"MOS Cuentas por Pagar Autos","grupo":"","clave":"AS_ADM_SaldosMOS_MES","depto":"AS","kind":"input","unit":"MES","seed":[0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5,0.5],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":73,"label":"Saldo Clientes","grupo":"","clave":"AS_ADM_SaldoClientes_FAC","depto":"AS","kind":"calc","unit":"FAC","seed":[1200000,1200004,600004,600006,600008,300005,450009,450001.5,150000.5],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":74,"label":"MOS Saldos Vencidos  Autos","grupo":"","clave":"AS_ADM_SaldosVencidosMOS_MES","depto":"AS","kind":"input","unit":"MES","seed":[0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2,0.2],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":75,"label":"Saldo Vencido Cliente","grupo":"","clave":"AS_ADM_SaldoClientesVencidas_FAC","depto":"AS","kind":"calc","unit":"FAC","seed":[480000,480001.6,240001.6,240002.4,240003.2,120002,180003.6,180000.6,60000.2],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":76,"label":"MOS Autos Nuevos","grupo":"","clave":"AS_ADM_InventarioMOS_MES","depto":"AS","kind":"input","unit":"MES","seed":[1.5,2.5,3.5,4.5,5.5,6.5,7.5,2.5,2.5],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":77,"label":"Inventario Max Autos","grupo":"","clave":"AS_ADM_InventarioTotal_PZAS","depto":"AS","kind":"calc","unit":"PZAS","seed":[12,20,14,18,22,13,23,8,3],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":78,"label":"Costo Promedio","grupo":"","clave":"AS_ADM_CostoPromInventario_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[246000.0,246000.82,246001.64,246002.46,246003.28,246004.1,246004.92,246000.82,246000.82],"tipo":"5REF","rank":5,"clase":"REFERENCIA","vol":0},{"r":79,"label":"Total Inventario","grupo":"","clave":"AS_ADM_InventarioTotal_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[2952000.0,4920016.4,3444022.96,4428044.28,5412072.16,3198053.3,5658113.16,1968006.56,738002.46],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":80,"label":"Porcentaje Baja Rotacion","grupo":"","clave":"AS_ADM_InventarioBR_PORC","depto":"AS","kind":"input","unit":"PORC","seed":[0.2,1.2,2.2,3.2,4.2,5.2,6.2,1.2,1.2],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":81,"label":"Max Inventario Baja Rotacion","grupo":"","clave":"AS_ADM_InventarioBR_VEH","depto":"AS","kind":"calc","unit":"VEH","seed":[2,24,31,58,92,68,143,10,4],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":82,"label":"Max Inventario Baja Rotacion","grupo":"","clave":"AS_ADM_InventarioBR_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[492000.0,5904019.68,7626050.84,2,22632301.76,16728278.8,35178703.56,2460008.2,984003.28],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":83,"label":"Compras de Autos","grupo":"","clave":"AS_ADM_Compras_VEH","depto":"AS","kind":"calc","unit":"VEH","seed":[8,8,4,4,4,2,3,3,1],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":84,"label":"Importe Compras de Autos","grupo":"","clave":"AS_ADM_Compras_MXN","depto":"AS","kind":"calc","unit":"MXN","seed":[1968000.0,1968006.56,984006.56,984009.84,984013.12,492008.2,738014.76,738002.46,246000.82],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":101,"label":"Inventario Inicial Nuevos","grupo":"","clave":null,"depto":"AN","kind":"input","unit":"VEH","seed":[0,0,0,0,0,0,0,0,0],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":1},{"r":102,"label":"Inventario Inicial Seminuevos","grupo":"","clave":null,"depto":"AS","kind":"input","unit":"VEH","seed":[0,0,0,0,0,0,0,0,0],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":1}],"Posventa":[{"r":4,"label":"UIO","grupo":"Mercado","clave":"SE_SE_UIO_VEH","depto":"SE","kind":"input","unit":"VEH","seed":[430,435,168,196,90,55,210,50,50],"tipo":"5REF","rank":5,"clase":"REFERENCIA","vol":1},{"r":5,"label":"Factura/Industria","grupo":"","clave":null,"depto":null,"kind":"calc","unit":"PORC","seed":[0.626822,0.602493,0.495575,0.430769,0.228426,0.241228,0.264484,0.035714,0.069252],"tipo":null,"rank":9,"vol":0},{"r":6,"label":"Contactos","grupo":"BDC","clave":"AC_AC_ProspectosServicio_CLI","depto":"AC","kind":"calc","unit":"CLI","seed":[409,413,151,186,86,52,200,48,48],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":7,"label":"Conversion a Contacto","grupo":"","clave":null,"depto":"AC","kind":"input","unit":"NUM","seed":[0.95,0.95,0.9,0.95,0.95,0.95,0.95,0.95,0.95],"tipo":null,"rank":9,"vol":0},{"r":8,"label":"Citas Agendadas","grupo":"","clave":null,"depto":"AC","kind":"calc","unit":"CLI","seed":[409,413,151,186,86,52,200,48,48],"tipo":null,"rank":9,"vol":0},{"r":9,"label":"Conversión a Citas","grupo":"","clave":null,"depto":"AC","kind":"input","unit":"PORC","seed":[1,1,1,1,1,1,1,1,1],"tipo":null,"rank":9,"vol":0},{"r":10,"label":"Citas Asistidas","grupo":"","clave":"SE_SE_CitasTaller_CLI","depto":"SE","kind":"calc","unit":"CLI","seed":[409,413,151,186,86,52,200,48,48],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":11,"label":"","grupo":"","clave":null,"depto":"AC","kind":"input","unit":"RATIO","seed":[1,1,1,1,1,1,1,1,1],"tipo":null,"rank":9,"vol":0},{"r":12,"label":"Retencion de Clientes","grupo":"","clave":"SE_DIR_RetencionClientes_PORC","depto":"SE","kind":"calc","unit":"PORC","seed":[0.951163,0.949425,0.89881,0.94898,0.955556,0.945455,0.952381,0.96,0.96],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":13,"label":"Ordenes de Mantenimiento","grupo":"Mantenimiento (MI)","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[409,413,151,186,86,52,200,48,48],"tipo":null,"rank":9,"vol":0},{"r":14,"label":"Ratio MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"RATIO","seed":[1,1,1,1,1,1,1,1,1],"tipo":null,"rank":9,"vol":0},{"r":15,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[1517,1517,1517,2065.08,1517,1517,1517,1517,1517],"tipo":null,"rank":9,"vol":0},{"r":16,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.52,0.52,0.52,0.54,0.52,0.52,0.52,0.52,0.52],"tipo":null,"rank":9,"vol":0},{"r":17,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[620453,626521,229067,384104.88,130462,78884,303400,72816,72816],"tipo":null,"rank":9,"vol":0},{"r":18,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[322635.56,325790.92,119114.84,207416.6352,67840.24,41019.68,157768,37864.32,37864.32],"tipo":null,"rank":9,"vol":0},{"r":19,"label":"Ordenes Públicas","grupo":"Órdenes Públicas (PU)","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[368,363,113,154,65,39,100,24,24],"tipo":null,"rank":9,"vol":0},{"r":20,"label":"Ratio PU","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"RATIO","seed":[0.9,0.88,0.75,0.83,0.75,0.75,0.5,0.5,0.5],"tipo":null,"rank":9,"vol":0},{"r":21,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[2580.32,2580.32,2380,3000,2380,2380.32,2580.32,2580.32,2580.32],"tipo":null,"rank":9,"vol":0},{"r":22,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.5,0.5,0.46,0.55,0.45,0.455271,0.55,0.55,0.55],"tipo":null,"rank":9,"vol":0},{"r":23,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[949557.76,936656.16,268940,462000,154700,92832.48,258032.0,61927.68,61927.68],"tipo":null,"rank":9,"vol":0},{"r":24,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[474778.88,468328.08,123712.4,254100.0,69615,42263.91,141917.6,34060.224,34060.224],"tipo":null,"rank":9,"vol":0},{"r":25,"label":"Ordenes de Garantias","grupo":"Garantías (GA)","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[103.886,82.6,22.65,26.97,38.7,13.208,30,7.2,7.2],"tipo":null,"rank":9,"vol":0},{"r":26,"label":"Ratio GA","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"RATIO","seed":[0.254,0.2,0.15,0.145,0.45,0.254,0.15,0.15,0.15],"tipo":null,"rank":9,"vol":0},{"r":27,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[5598.403846,5584.337349,6918.823192,5829.703704,4671.468654,4671.468654,5829.703704,5829.703704,5829.703704],"tipo":null,"rank":9,"vol":0},{"r":28,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.22,0.07,0.19,0.19,0.185488,0.22,0.19,0.19,0.19],"tipo":null,"rank":9,"vol":0},{"r":29,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[581595.781962,461266.26506,156711.345304,157227.108889,180785.836904,61700.75798,174891.111111,41973.866667,41973.866667],"tipo":null,"rank":9,"vol":0},{"r":30,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[127951.072032,32288.638554,29775.155608,29873.150689,33533.661635,13574.166756,33229.311111,7975.034667,7975.034667],"tipo":null,"rank":9,"vol":0},{"r":31,"label":"Ordenes de HYP","grupo":"HYP","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[25,25,9,10,5,3,4,1,1],"tipo":null,"rank":9,"vol":0},{"r":32,"label":"Ratio HYP","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"RATIO","seed":[0.06,0.06,0.06,0.055,0.06,0.06,0.02,0.02,0.02],"tipo":null,"rank":9,"vol":0},{"r":33,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[31960,31960,31960,33266.1,31960,31960,33266.1,33266.1,33266.1],"tipo":null,"rank":9,"vol":0},{"r":34,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.4,0.3,0.3,0.3,0.4,0.4,0.4,0.4,0.4],"tipo":null,"rank":9,"vol":0},{"r":35,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[799000,799000,287640,332661,159800,95880,133064.4,33266.1,33266.1],"tipo":null,"rank":9,"vol":0},{"r":36,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[319600,239700,86292,99798.3,63920,38352,53225.76,13306.44,13306.44],"tipo":null,"rank":9,"vol":0},{"r":37,"label":"Daños Origen","grupo":"Daños Origen (DO)","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[30,35,4,13,4,1,4,1,1],"tipo":null,"rank":9,"vol":0},{"r":38,"label":"Ratio DO","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"RATIO","seed":[0.073,0.085,0.028,0.068,0.046784,0.019139,0.02,0.02,0.02],"tipo":null,"rank":9,"vol":0},{"r":39,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[20578,20578,20578,11153.846154,20578,20578,11153.846154,11153.846154,11153.846154],"tipo":null,"rank":9,"vol":0},{"r":40,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.88,0.88,0.88,0.4,0.88,0.88,0.88,0.88,0.88],"tipo":null,"rank":9,"vol":0},{"r":41,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[617340,720230,82312,145000.0,82312,20578,44615.384615,11153.846154,11153.846154],"tipo":null,"rank":9,"vol":0},{"r":42,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[543259.2,633802.4,72434.56,58000.0,72434.56,18108.64,39261.538462,9815.384615,9815.384615],"tipo":null,"rank":9,"vol":0},{"r":43,"label":"Ordenes PDI","grupo":"PDI","clave":null,"depto":"SE","kind":"calc","unit":"ORD","seed":[68,68,32,36,32,15,23,26,12],"tipo":null,"rank":9,"vol":0},{"r":44,"label":"Ticket Prom MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"MXN","seed":[500,500,500,500,500,500,500,500,500],"tipo":null,"rank":9,"vol":0},{"r":45,"label":"Margen Bruto MI","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.88,0.88,0.88,0.88,0.88,0.88,0.88,0.88,0.88],"tipo":null,"rank":9,"vol":0},{"r":46,"label":"Ventas MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[34000,34000,16000,18000,16000,7500,11500,13000,6000],"tipo":null,"rank":9,"vol":0},{"r":47,"label":"Utilidad Bruta MI","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[29920,29920,14080,15840,14080,6600,10120,11440,5280],"tipo":null,"rank":9,"vol":0},{"r":48,"label":"Ordenes Recibidas","grupo":"Totales Servicio","clave":"SE_SE_OrdenesRecibidas_ORD","depto":"SE","kind":"calc","unit":"ORD","seed":[1003.886,986.6,331.65,425.97,230.7,123.208,361,107.2,93.2],"tipo":"4AR","rank":4,"clase":"REFERENCIA","vol":0},{"r":49,"label":"Dias Habiles","grupo":"","clave":null,"depto":"ADM","kind":"input","unit":"DIAS","seed":[24,24,24,24,24,24,24,24,24],"tipo":null,"rank":9,"vol":0},{"r":50,"label":"Entradas Diarias","grupo":"","clave":"SE_SE_EntradasDiarias_ORD","depto":"SE","kind":"calc","unit":"ORD","seed":[41.828583,41.108333,13.81875,17.74875,9.6125,5.133667,15.041667,4.466667,3.883333],"tipo":"3EM","rank":3,"clase":"NULL","vol":0},{"r":51,"label":"Ticket Prom Total","grupo":"","clave":"SE_ADM_TicketProm_MXN","depto":"SE","kind":"calc","unit":"MXN","seed":[3588.00356,3626.265381,3137.857215,3519.010702,3138.534187,2900.584686,2563.719933,2184.118403,2437.097562],"tipo":"5REF","rank":5,"clase":"DESEMPEÑO","vol":0},{"r":52,"label":"Margen Bruto","grupo":"","clave":"SE_ADM_MargenBruto_PORC","depto":"SE","kind":"calc","unit":"PORC","seed":[0.504767,0.483507,0.428002,0.44365,0.443918,0.44748,0.470579,0.488864,0.47681],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":53,"label":"Ventas Totales","grupo":"","clave":"SE_ADM_VentasNetas_MXN","depto":"SE","kind":"calc","unit":"MXN","seed":[3601946.541962,3577673.42506,1040670.345304,1498992.988889,724059.836904,357375.23798,925502.895726,234137.492821,227137.492821],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":54,"label":"Utilidad Bruta MI","grupo":"","clave":"SE_ADM_UtilidadBruta_MXN","depto":"SE","kind":"calc","unit":"MXN","seed":[1818144.712032,1729830.038554,445408.955608,665028.085889,321423.461635,159918.396756,435522.209573,114461.403282,108301.403282],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":55,"label":"Máximo Saldo Clientes","grupo":"Saldos Servicio","clave":"SE_ADM_SaldoClientes_MXN","depto":"SE","kind":"calc","unit":"MXN","seed":[1080583.962588,1073302.027518,312201.103591,449697.896667,217217.951071,107212.571394,277650.868718,70241.247846,68141.247846],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":56,"label":"MOS Saldo Cliente","grupo":"","clave":"SE_ADM_SaldosMOS_MES","depto":"SE","kind":"input","unit":"MES","seed":[0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":57,"label":"Máximo Saldo Vencido","grupo":"","clave":"SE_ADM_SaldoClientesVencidas_MXN","depto":"SE","kind":"calc","unit":"MXN","seed":[540291.981294,536651.013759,156100.551796,224848.948333,108608.975536,53606.285697,138825.434359,35120.623923,34070.623923],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":58,"label":"MOS Saldo Vencido","grupo":"","clave":"SE_ADM_SaldosVencidosMOS_MES","depto":"SE","kind":"input","unit":"MES","seed":[0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":59,"label":"% sobre Ventas Servicio","grupo":"Refacciones - Servicio","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.572988,0.578635,0.690807,0.582141,0.534343,0.549842,0.457143,0.457143,0.457143],"tipo":null,"rank":9,"vol":0},{"r":60,"label":"Ventas Refacciones Servicio","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[2063871.142734,2070166.509131,718902.273742,872624.977549,386896.223617,196500.041531,423087.038046,107034.282432,103834.282432],"tipo":null,"rank":9,"vol":0},{"r":61,"label":"Costo Refacciones Servicio","grupo":"","clave":null,"depto":"SE","kind":"calc","unit":"MXN","seed":[825548.457094,724558.278196,251615.79581,305418.742142,135413.678266,68775.014536,148080.463316,37461.998851,36341.998851],"tipo":null,"rank":9,"vol":0},{"r":62,"label":"Margen Refacciones Servicio","grupo":"","clave":null,"depto":"SE","kind":"input","unit":"PORC","seed":[0.4,0.35,0.35,0.35,0.35,0.35,0.35,0.35,0.35],"tipo":null,"rank":9,"vol":0},{"r":64,"label":"% sobre Ventas Servicio","grupo":"","clave":null,"depto":"RE","kind":"input","unit":"PORC","seed":[0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01,0.01],"tipo":null,"rank":9,"vol":0},{"r":65,"label":"Ventas Refacciones Mostrador","grupo":"Refacciones - Mostrador","clave":"RE_ADM_VentasNetas_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[36019.46542,35776.734251,10406.703453,14989.929889,7240.598369,3573.75238,9255.028957,2341.374928,2271.374928],"tipo":"3EM","rank":3,"clase":"DESEMPEÑO","vol":0},{"r":66,"label":"Costo Refacciones Mostrado","grupo":"","clave":null,"depto":"RE","kind":"calc","unit":"MXN","seed":[14407.786168,14310.6937,4162.681381,5995.971956,2896.239348,1429.500952,3702.011583,936.549971,908.549971],"tipo":null,"rank":9,"vol":0},{"r":67,"label":"Margen Refacciones Mostrador","grupo":"","clave":"RE_ADM_MargenBruto_PORC","depto":"RE","kind":"input","unit":"PORC","seed":[0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4,0.4],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":69,"label":"Total Ventas Refacciones","grupo":"Refacciones - Total","clave":"RE_RE_ConsumoNeto_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[2099890.608153,2105943.243382,729308.977195,887614.907438,394136.821986,200073.793911,432342.067004,109375.65736,106105.65736],"tipo":"3EM","rank":3,"clase":"NULL","vol":0},{"r":70,"label":"Total Costo Refacciones","grupo":"","clave":"RE_RE_CostoConsumoNeto_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[839956.243261,738868.971896,255778.477191,311414.714098,138309.917613,70204.515488,151782.474899,38398.548823,37250.548823],"tipo":"3EM","rank":3,"clase":"NULL","vol":0},{"r":71,"label":"Margen Refacciones","grupo":"","clave":null,"depto":"RE","kind":"calc","unit":"PORC","seed":[0.4,0.350849,0.350713,0.350844,0.350919,0.350893,0.35107,0.35107,0.35107],"tipo":null,"rank":9,"vol":0},{"r":72,"label":"Utilidad Bruta Refacciones","grupo":"","clave":null,"depto":"RE","kind":"calc","unit":"MXN","seed":[1259934.364892,1367074.271485,473530.500004,576200.19334,255826.904372,129869.278423,280559.592105,70977.108538,68855.108538],"tipo":null,"rank":9,"vol":0},{"r":73,"label":"Inventario Inicial","grupo":"Inventario Refacciones","clave":null,"depto":"RE","kind":"calc","unit":"MXN","seed":[825548.457094,724558.278196,251615.79581,305418.742142,135413.678266,68775.014536,148080.463316,37461.998851,36341.998851],"tipo":null,"rank":9,"vol":0},{"r":74,"label":"MOS Refacciones","grupo":"","clave":"RE_ADM_InventarioMOS_MES","depto":"RE","kind":"input","unit":"MES","seed":[1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5,1.5],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":75,"label":"Inventario Máximo","grupo":"","clave":"RE_ADM_InventarioTotal_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[1259934.364892,1108303.457844,383667.715786,467122.071146,207464.87642,105306.773232,227673.712349,57597.823234,55875.823234],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":76,"label":"Máximo Compras","grupo":"","clave":"RE_ADM_Compras_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[1274342.15106,1122614.151544,387830.397168,473118.043102,210361.115768,106736.274184,231375.723932,58534.373205,56784.373205],"tipo":"4AR","rank":4,"clase":"DESEMPEÑO","vol":0},{"r":77,"label":"Obsoleto sobre Costo Venta PORC","grupo":"","clave":"RE_RE_RefaccionesObsoletas_PORC","depto":"RE","kind":"input","unit":"PORC","seed":[0.17,0.17,0.17,0.17,0.17,0.17,0.17,0.17,0.17],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":78,"label":"Máximo Obsoleto MXN","grupo":"","clave":"RE_ADM_InventarioBR_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[142792.561354,125607.725222,43482.341122,52940.501397,23512.685994,11934.767633,25803.020733,6527.7533,6332.5933],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":79,"label":"Ordenes Criticas sonbre Recibidas PORC","grupo":"Órdenes Críticas","clave":"SE_SE_PorOrdenesCriticas_PORC","depto":"SE","kind":"input","unit":"PORC","seed":[0.03,0.03,0.03,0.03,0.03,0.03,0.03,0.03,0.03],"tipo":"2RU","rank":2,"clase":"CONTROL","vol":0},{"r":80,"label":"Máximo Ordenes Criticas ORD","grupo":"","clave":"SE_SE_OrdenesCriticas_ORD","depto":"SE","kind":"calc","unit":"ORD","seed":[30.11658,29.598,9.9495,12.7791,6.921,3.69624,10.83,3.216,2.796],"tipo":"3EM","rank":3,"clase":"CONTROL","vol":0},{"r":81,"label":"Estadia Ordenes","grupo":"","clave":"SE_SE_Estadia_DIAS","depto":"SE","kind":"input","unit":"DIAS","seed":[2,2,2,2,2,2,2,2,2],"tipo":"3EM","rank":3,"clase":"NULL","vol":0},{"r":82,"label":"NPS Posventa","grupo":"Experiencia Cliente","clave":"DIR_DIR_NPS_CALIF","depto":"DIR","kind":"input","unit":"CALIF","seed":[90,90,90,90,90,90,90,90,90],"tipo":"3EM","rank":3,"clase":"PERCEPCION","vol":0},{"r":83,"label":"CSI Posventa","grupo":"","clave":"DIR_DIR_ExperienciaCliente_CALIF","depto":"DIR","kind":"input","unit":"CALIF","seed":[94,94,94,94,94,94,94,94,94],"tipo":"4AR","rank":4,"clase":"PERCEPCION","vol":0},{"r":85,"label":"Máximo Saldo Clientes","grupo":"Saldos Refacciones","clave":"RE_ADM_SaldoClientes_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[10805.839626,10733.020275,3122.011036,4496.978967,2172.179511,1072.125714,2776.508687,702.412478,681.412478],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":86,"label":"MOS Saldo Cliente","grupo":"","clave":"RE_ADM_SaldosMOS_MES","depto":"RE","kind":"input","unit":"MES","seed":[0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3,0.3],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":87,"label":"Máximo Saldo Vencido","grupo":"","clave":"RE_ADM_SaldoClientesVencidas_MXN","depto":"RE","kind":"calc","unit":"MXN","seed":[5402.919813,5366.510138,1561.005518,2248.489483,1086.089755,536.062857,1388.254344,351.206239,340.706239],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0},{"r":88,"label":"MOS Saldo Vencido","grupo":"","clave":"RE_ADM_SaldosVencidosMOS_MES","depto":"RE","kind":"input","unit":"MES","seed":[0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15,0.15],"tipo":"4AR","rank":4,"clase":"CONTROL","vol":0}],"_sections":{"Ventas":[{"t":"Mercado y Participación","i":"ti-chart-pie","rows":[4,5,6,7],"sum":[4,5]},{"t":"Atracción de Clientes","i":"ti-magnet","rows":[8,9,10,11,12,13,14,15,16,17,18,19,20,21],"sum":[14,18,20]},{"t":"Citas (BDC)","i":"ti-calendar-event","rows":[22,23,24,25,26,27,28,29,30],"sum":[22,26]},{"t":"Afluencia y Conversión","i":"ti-users-group","rows":[31,32,33,34,35,36,37,38,39,40,41,42,43],"sum":[31,35,39,43]},{"t":"Venta y Facturación · Nuevos","i":"ti-receipt","rows":[44,103,45,46,47,48,49,50],"sum":[44,103,48,50]},{"t":"Saldos e Inventario · Nuevos","i":"ti-building-warehouse","rows":[51,52,53,54,55,56,57,58,59,60,61,101,62,63],"sum":[58,52]},{"t":"Autos Seminuevos","i":"ti-car","rows":[64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,102,83,84],"sum":[64,69,71]}],"Posventa":[{"t":"Mercado (UIO)","i":"ti-chart-pie","rows":[4,5],"sum":[4]},{"t":"Atracción y Retención","i":"ti-magnet","rows":[6,7,8,9,10,11,12],"sum":[6,10,12]},{"t":"Mantenimiento (MI)","i":"ti-tool","rows":[13,14,15,16,17,18],"sum":[13,17,18]},{"t":"Órdenes Públicas (PU)","i":"ti-tools","rows":[19,20,21,22,23,24],"sum":[19,23]},{"t":"Garantías (GA)","i":"ti-shield-check","rows":[25,26,27,28,29,30],"sum":[25,29]},{"t":"Hojalatería y Pintura (HYP)","i":"ti-spray","rows":[31,32,33,34,35,36],"sum":[31,35]},{"t":"Daños Origen (DO)","i":"ti-alert-triangle","rows":[37,38,39,40,41,42],"sum":[37,41]},{"t":"PDI","i":"ti-clipboard-check","rows":[43,44,45,46,47],"sum":[43,46]},{"t":"Totales Servicio","i":"ti-sum","rows":[48,49,50,51,52,53,54],"sum":[48,53,54]},{"t":"Saldos Servicio","i":"ti-cash","rows":[55,56,57,58],"sum":[55]},{"t":"Refacciones","i":"ti-packages","rows":[59,60,61,62,64,65,66,67,69,70,71,72],"sum":[69,70,72]},{"t":"Inventario Refacciones","i":"ti-building-warehouse","rows":[73,74,75,76,77,78],"sum":[75,76,78]},{"t":"Órdenes Críticas","i":"ti-urgent","rows":[79,80,81],"sum":[80,81]},{"t":"Experiencia Cliente","i":"ti-mood-smile","rows":[82,83],"sum":[82,83]},{"t":"Saldos Refacciones","i":"ti-cash","rows":[85,86,87,88],"sum":[85]}]},"_tipoMeta":{"1ME":{"n":"Meta","c":"meta"},"2RU":{"n":"Rumbo","c":"rumbo"},"3EM":{"n":"Empuje","c":"empuje"},"4AR":{"n":"Arranque","c":"arranque"},"5REF":{"n":"Referencia","c":"refer"}},"_crmConsolida":{"host":8,"from":13,"suma":[8,10,12,14,16,18,20,22,24,26,31,35,37,39],"peso":{"27":14,"28":14,"32":31,"33":31,"34":31,"36":31,"41":37,"43":31}}};
 
 const SUC = [
  {code:4,name:'MG Celaya',marca:'MG'},{code:5,name:'MG Irapuato',marca:'MG'},
@@ -446,7 +446,7 @@ function computeVentas(c){
   const mLead=v[6];   // cada sucursal usa su propio mercado competitivo
   v[5]=iferr(v[44],v[4]); v[7]=iferr(v[44],v[6]);
   v[8]=R(mLead*v[9]); v[10]=R(mLead*v[11]); v[12]=R(v[8]*v[13]);
-  v[14]=v[8]+v[10]+v[12]; v[15]=iferr(v[14],v[6]); v[17]=v[16]*v[14];
+  v[14]=v[8]+v[10]+v[12]; v[15]=iferr(v[14],v[6]); v[17]=v[16]*(v[10]+v[12]);
   v[18]=R(mLead*v[19]); v[20]=R(mLead*v[21]); v[22]=R(v[18]*v[23]);
   v[24]=R(v[14]*v[25]); v[26]=R((v[8]+v[10])*v[27]); v[29]=R(v[12]*v[30]);
   v[31]=v[20]+v[22]+v[26]; v[35]=R(v[31]*v[36]); v[37]=R(v[31]*v[38]);
@@ -454,10 +454,11 @@ function computeVentas(c){
   v[42]=R((v[20]*v[33])+(v[26]*v[32])+(v[22]*v[34])); v[43]=iferr(v[42],v[31]);
   v[46]=iferr(v[45],v[6]); v[48]=v[44]*v[47]; v[50]=v[48]*v[49];
   v[52]=v[48]*v[51]; v[54]=v[48]*v[53]; v[56]=R(v[44]*v[55]); v[57]=v[47]*(1-v[49]);
-  v[58]=v[56]*v[57]; v[60]=R(v[56]*v[59]); v[61]=v[60]*v[57]; v[62]=v[44]; v[63]=v[62]*v[57];
+  v[58]=v[56]*v[57]; v[60]=R(v[56]*v[59]); v[61]=v[60]*v[57]; v[62]=Math.max(0,R(v[44]*(v[55]+1)-(+v[101]||0))); v[63]=v[62]*v[57];
   v[64]=R(v[44]*v[65]); v[67]=R(v[66]*v[44]); v[69]=v[64]*v[68]; v[71]=v[69]*v[70];
   v[73]=v[69]*v[72]; v[75]=v[69]*v[74]; v[77]=R(v[64]*v[76]); v[78]=v[68]*(1-v[70]);
-  v[79]=v[77]*v[78]; v[81]=R(v[77]*v[80]); v[82]=v[81]*v[78]; v[83]=v[64]; v[84]=v[83]*v[78];
+  v[79]=v[77]*v[78]; v[81]=R(v[77]*v[80]); v[82]=v[81]*v[78]; v[83]=Math.max(0,R(v[64]*(v[76]+1)-(+v[102]||0))); v[84]=v[83]*v[78];
+  v[103]=v[44];
   return v;
 }
 function computePosventa(c,V){
@@ -782,10 +783,13 @@ function valorConsolidadoUru(sh, r){
   return vU; // fuera del embudo CRM: queda tal cual (DMS, inventario, etc.)
 }
 const CRMrows=new Set([...(CRMC.suma||[]),...Object.keys(CRMC.peso||{}).map(Number)]);
-function exportRows(){
+function exportRows(marcaFiltro, sheetFiltro){
   const rows=[];
-  for(const sh of ['Ventas','Posventa']) for(const row of MODEL[sh]) if(row.clave)
+  const sheets = sheetFiltro ? [sheetFiltro] : ['Ventas','Posventa'];
+  for(const sh of sheets) for(const row of MODEL[sh]) if(row.clave)
     SUC.forEach((s,c)=>{
+      // Filtrar por marca si se especificó
+      if(marcaFiltro && s.marca !== marcaFiltro) return;
       const esCRM = (sh==='Ventas' && CRMrows.has(row.r));
       // Zamora NO emite filas CRM (viajan a Uruapán); el resto sí emite
       if(esCRM && c===idxZamora) return;
@@ -798,8 +802,8 @@ function exportRows(){
     });
   return rows;
 }
-function genCSV(){
-  const r=exportRows(); const P={a:document.getElementById('pAnio').value,m:document.getElementById('pMes').value,
+function genCSV(marca, sheet){
+  const r=exportRows(marca, sheet); const P={a:document.getElementById('pAnio').value,m:document.getElementById('pMes').value,
     v:document.getElementById('pVersion').value,t:document.getElementById('pTipo').value,f:document.getElementById('pFrec').value};
   let csv='Id_ClaveIndicador,Concepto,Depto,Unidad,TipoIndicador,Id_Sucursal,Sucursal,Valor,Id_FechaCorte,FrecuenciaClave,TipoObjetivo,VersionPlan\n';
   const fc=fechaCorte();
@@ -807,20 +811,40 @@ function genCSV(){
   return csv;
 }
 function esc(s){return String(s).replace(/'/g,"''");}
-function genSQL(){
+function genSQL(marca, sheet){
   const A=document.getElementById('pAnio').value,M=pad(+document.getElementById('pMes').value);
   const V=esc(document.getElementById('pVersion').value),T=esc(document.getElementById('pTipo').value),F=esc(document.getElementById('pFrec').value);
   const fc=A+M+'01';
-  const r=exportRows().filter(x=>x.valor!=null && !isNaN(x.valor));
-  let vals=r.map(x=>`  ('${esc(x.clave)}', ${x.suc}, ${(+x.valor).toFixed(6)})`).join(',\n');
+  const r=exportRows(marca, sheet).filter(x=>x.valor!=null && !isNaN(x.valor));
+  // Sucursales incluidas en este script (de la marca filtrada)
+  const sucsIncluidas = SUC.filter(s=>s.marca===marca);
+  const numSucs = sucsIncluidas.length;
+  const numIndic = numSucs > 0 ? Math.round(r.length / numSucs) : 0;
+  // SQL Server limita a 1000 row-values por INSERT VALUES (error 10738).
+  // Dividimos en chunks de 999 para tener margen, generando múltiples INSERT statements.
+  const CHUNK=999;
+  const inserts=[];
+  for(let i=0;i<r.length;i+=CHUNK){
+    const slice=r.slice(i,i+CHUNK);
+    const vals=slice.map(x=>`  ('${esc(x.clave)}', ${x.suc}, ${(+x.valor).toFixed(6)})`).join(',\n');
+    inserts.push(`INSERT INTO @Plan (Id_ClaveIndicador, Id_Sucursal, Valor) VALUES\n${vals};`);
+  }
+  const allInserts=inserts.join('\n');
+  const numChunks=inserts.length;
+  // La consolidación CRM Uruapán+Zamora solo aplica para Ventas en marca MG
+  const notaCRM = (sheet==='Ventas' && marca==='MG')
+    ? '\n   CRM ...........: embudo CRM de MG Zamora (13) consolidado en MG Uruapán (8): conteos sumados, % ponderados por volumen.'
+    : '';
   return `/* =====================================================================
    CARGA DE OBJETIVOS  ·  Consola de Planeación ADC
+   Marca .........: ${marca}
+   Pestaña .......: ${sheet}
    Periodo .......: ${MESES[+M-1]} ${A}  (Id_FechaCorte = ${fc})
    VersionPlan ...: ${V}      TipoObjetivo: ${T}      Frecuencia: ${F}
-   Filas .........: ${r.length}  (${r.length/SUC.length|0} indicadores × ${SUC.length} sucursales)
+   Filas .........: ${r.length}  (${numIndic} indicadores × ${numSucs} sucursales de ${marca})
+   Lotes INSERT ..: ${numChunks}  (chunks de ${CHUNK} filas — evita error 10738 de SQL Server)
    Destino .......: calc.usp_Cargar_Indicador_Objetivo  (TVP fact.tt_IndicadorObjetivo)
-   Resolución ....: por JOIN natural (Id_ClaveIndicador + Id_Sucursal) — sin claves sustitutas quemadas
-   CRM ...........: embudo CRM de MG Zamora (13) consolidado en MG Uruapán (8) al cargar: conteos sumados, % ponderados por volumen. Zamora se planea aparte (mercado/DMS propios) pero no emite filas CRM.
+   Resolución ....: por JOIN natural (Id_ClaveIndicador + Id_Sucursal) — sin claves sustitutas quemadas${notaCRM}
    ===================================================================== */
 SET NOCOUNT ON; SET XACT_ABORT ON;
 
@@ -831,8 +855,7 @@ DECLARE @FechaCorte int      = ${fc};
 
 /* ---------- PASO 1 · Staging con CLAVES NATURALES (lo que produce la Consola) ---------- */
 DECLARE @Plan TABLE (Id_ClaveIndicador varchar(255), Id_Sucursal int, Valor decimal(19,6));
-INSERT INTO @Plan (Id_ClaveIndicador, Id_Sucursal, Valor) VALUES
-${vals};
+${allInserts}
 
 /* ---------- PASO 2 · Resolución a claves sustitutas (espejo del motor real) ----------
    Id_Indicador               <- dim.Indicador (IsCurrent = 1)
@@ -899,18 +922,107 @@ function download(text,name,mime){const b=new Blob([text],{type:mime||'text/plai
 
 /* ===================== EVENTOS ===================== */
 function periodStamp(){const A=document.getElementById('pAnio').value,M=pad(+document.getElementById('pMes').value);return A+M;}
-document.getElementById('btnSQL').onclick=()=>{
-  const sql=genSQL();
-  openModal('Script de carga · DWH',
-    `<div class="note">Script auto-contenido y portable: <b>resuelve Id_Indicador y NivelAnalisis por JOIN</b> al ejecutarse, e incluye validación previa. Revisa los SELECT de control y luego descomenta el PASO 3.</div><pre>${highlightSQL(sql)}</pre>`,
-    sql,`Carga_Objetivos_${periodStamp()}.sql`);
-};
-document.getElementById('btnCSV').onclick=()=>{
-  const csv=genCSV();
-  openModal('Respaldo · Excel / CSV',
-    `<div class="note">Archivo CSV (lo abre Excel directamente) con los ${exportRows().filter(x=>x.clave!==undefined).length} objetivos × sucursal y los parámetros del periodo.</div><pre>${csv.split('\n').slice(0,18).join('\n')}\n…</pre>`,
-    csv,`Objetivos_${periodStamp()}.csv`);
-};
+
+// Lanza la generación de SQL o CSV ya con marca y pestaña resueltas
+function ejecutarExport(tipo, marca, sheet){
+  if(tipo==='SQL'){
+    const sql = genSQL(marca, sheet);
+    const fname = `Plan_${marca}_${sheet}_${periodStamp()}.sql`;
+    openModal(`Script de carga · ${marca} · ${sheet}`,
+      `<div class="note">Script para <b>${marca}</b> · pestaña <b>${sheet}</b>. Auto-contenido: resuelve Id_Indicador y NivelAnalisis por JOIN al ejecutarse. Revisa los SELECT de control y luego descomenta el PASO 3.</div><pre>${highlightSQL(sql)}</pre>`,
+      sql, fname);
+  } else {
+    const csv = genCSV(marca, sheet);
+    const n = exportRows(marca, sheet).filter(x=>x.clave!==undefined).length;
+    const fname = `Plan_${marca}_${sheet}_${periodStamp()}.csv`;
+    openModal(`Respaldo · ${marca} · ${sheet} · CSV`,
+      `<div class="note">Archivo CSV con los <b>${n}</b> objetivos × sucursal de <b>${marca}</b> · pestaña <b>${sheet}</b>.</div><pre>${csv.split('\n').slice(0,18).join('\n')}\n…</pre>`,
+      csv, fname);
+  }
+}
+
+// Punto de entrada común: valida pestaña, pide marca si hace falta, ejecuta
+function iniciarExport(tipo){
+  // 1. Validar pestaña (Embudo no tiene sentido para exportar)
+  if(curTab === 'Embudo'){
+    toast('Cambia a Ventas o Posventa para exportar');
+    return;
+  }
+  const sheet = curTab; // 'Ventas' o 'Posventa'
+  // 2. Resolver marca
+  if(marcaFilter !== 'ALL'){
+    // Filtro ya está en una marca específica → ir directo
+    ejecutarExport(tipo, marcaFilter, sheet);
+  } else {
+    // Filtro en Todas → pedir marca con modal
+    abrirSelectorMarca(tipo, sheet);
+  }
+}
+
+// Modal simple con 3 botones para elegir marca
+function abrirSelectorMarca(tipo, sheet){
+  const body = `
+    <div style="display:flex;flex-direction:column;gap:18px;padding:6px 4px">
+      <div style="background:var(--cyan-soft);border-left:3px solid var(--cyan);padding:11px 14px;border-radius:6px;font-size:12.5px;color:var(--navy);line-height:1.55">
+        <b>${tipo==='SQL'?'Generar SQL':'Generar CSV'} · pestaña ${sheet}</b><br>
+        Selecciona la marca para la que quieres generar el archivo. Solo se incluirán las sucursales de esa marca.
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px">
+        <button class="marca-pick" data-m="MG" style="padding:18px 14px;border:2px solid var(--cyan);background:var(--cyan-soft);border-radius:10px;cursor:pointer;font-family:var(--mono);font-size:13px;font-weight:700;color:var(--cyan-dark);transition:all .15s">
+          <div style="font-size:18px;margin-bottom:4px">◆ MG</div>
+          <div style="font-size:10px;font-weight:400;opacity:.8">${colsDeMarca('MG').length} sucursales</div>
+        </button>
+        <button class="marca-pick" data-m="JETOUR" style="padding:18px 14px;border:2px solid var(--amber);background:var(--amber-soft);border-radius:10px;cursor:pointer;font-family:var(--mono);font-size:13px;font-weight:700;color:var(--amber-ink);transition:all .15s">
+          <div style="font-size:18px;margin-bottom:4px">◆ JETOUR</div>
+          <div style="font-size:10px;font-weight:400;opacity:.8">${colsDeMarca('JETOUR').length} sucursales</div>
+        </button>
+        <button class="marca-pick" data-m="CHEVROLET" style="padding:18px 14px;border:2px solid #C2410C;background:#FED7AA;border-radius:10px;cursor:pointer;font-family:var(--mono);font-size:13px;font-weight:700;color:#7C2D12;transition:all .15s">
+          <div style="font-size:18px;margin-bottom:4px">◆ Chevrolet</div>
+          <div style="font-size:10px;font-weight:400;opacity:.8">${colsDeMarca('CHEVROLET').length} sucursales</div>
+        </button>
+      </div>
+    </div>
+  `;
+
+  // Guardar referencias para restaurar después
+  const dl = document.getElementById('modalDownload');
+  const cp = document.getElementById('modalCopy');
+  const onclickDLOriginal = dl.onclick;
+  const dlInnerOriginal = dl.innerHTML;
+  const cpDisplayOriginal = cp.style.display;
+
+  document.getElementById('modalTitle').textContent = `Selecciona marca · ${tipo}`;
+  document.getElementById('modalBody').innerHTML = body;
+  cp.style.display = 'none';
+  dl.style.display = 'none';
+
+  const restaurar = () => {
+    dl.onclick = onclickDLOriginal;
+    dl.innerHTML = dlInnerOriginal;
+    dl.style.display = '';
+    cp.style.display = cpDisplayOriginal;
+  };
+
+  // Bind clicks en los 3 botones de marca
+  document.querySelectorAll('.marca-pick').forEach(btn => {
+    btn.onclick = () => {
+      const marcaElegida = btn.dataset.m;
+      restaurar();
+      closeModal();
+      // Pequeño delay para que el modal anterior cierre antes de abrir el nuevo
+      setTimeout(() => ejecutarExport(tipo, marcaElegida, sheet), 60);
+    };
+  });
+
+  // Restaurar si cierran con X
+  const origX = document.getElementById('modalX').onclick;
+  document.getElementById('modalX').onclick = () => { restaurar(); closeModal(); document.getElementById('modalX').onclick = origX; };
+
+  document.getElementById('modal').classList.add('open');
+}
+
+document.getElementById('btnSQL').onclick = () => iniciarExport('SQL');
+document.getElementById('btnCSV').onclick = () => iniciarExport('CSV');
 document.getElementById('modalCopy').onclick=()=>{navigator.clipboard.writeText(modalPayload).then(()=>toast('Copiado al portapapeles'));};
 document.getElementById('modalDownload').onclick=()=>{download(modalPayload,modalName,modalName.endsWith('.sql')?'text/sql':'text/csv;charset=utf-8');toast('Descargado · '+modalName);closeModal();};
 document.getElementById('modalX').onclick=closeModal;
@@ -1097,6 +1209,220 @@ function abrirSaveModal(){
 
 document.getElementById('btnSavePlan').onclick = abrirSaveModal;
 
+// Detecta qué marcas y áreas vienen en el archivo cargado
+function detectarContenidoPlan(plan){
+  const contenido = { marcas: [], areas: [], metadata: {} };
+
+  // Detectar marcas: del meta (formato nuevo) o de los datos (formato viejo/consolidado)
+  if(plan.meta && plan.meta.marca){
+    contenido.marcas = [plan.meta.marca];
+  } else if(plan.state){
+    // Formato viejo: deducir marcas por los códigos de sucursal presentes
+    const codesPresentes = new Set();
+    for(const sh of ['Ventas','Posventa']){
+      if(!plan.state[sh]) continue;
+      for(const r in plan.state[sh]){
+        const cells = plan.state[sh][r];
+        if(typeof cells === 'object' && !Array.isArray(cells)){
+          // formato code:valor
+          Object.keys(cells).forEach(c => codesPresentes.add(c));
+        }
+      }
+    }
+    const marcasEncontradas = new Set();
+    SUC.forEach(s => { if(codesPresentes.has(s.code)) marcasEncontradas.add(s.marca); });
+    contenido.marcas = [...marcasEncontradas];
+    if(contenido.marcas.length === 0) contenido.marcas = ['MG','JETOUR','CHEVROLET']; // fallback
+  }
+
+  // Detectar áreas con datos reales
+  if(plan.state){
+    for(const sh of ['Ventas','Posventa']){
+      if(plan.state[sh] && Object.keys(plan.state[sh]).length > 0){
+        contenido.areas.push(sh);
+      }
+    }
+  }
+
+  // Metadata útil para mostrar
+  contenido.metadata = {
+    marca:         plan.meta && plan.meta.marca,
+    periodo:       plan.meta && plan.meta.anio && plan.meta.mes
+                   ? `${MESES[+plan.meta.mes-1]} ${plan.meta.anio}` : null,
+    version:       plan.meta && (plan.meta.version_archivo || plan.meta.version),
+    guardado:      plan.meta && plan.meta.guardado
+                   ? new Date(plan.meta.guardado).toLocaleString('es-MX',
+                       { day:'2-digit', month:'short', hour:'2-digit', minute:'2-digit' })
+                   : null
+  };
+
+  return contenido;
+}
+
+// Aplica un plan filtrado por marcas y áreas seleccionadas
+function applyPlanByMarcaFiltrado(plan, marcasSel, areasSel){
+  if(!plan || !plan.meta) throw new Error('Archivo sin metadatos');
+  const marca = plan.meta.marca;
+  if(!marca) throw new Error('El archivo no especifica marca');
+  if(!marcasSel.includes(marca)){
+    return { marca, version: plan.meta.version_archivo||1, sucursales:0, omitido:true };
+  }
+
+  const cols = colsDeMarca(marca);
+  if(cols.length === 0) throw new Error('Marca desconocida en este sistema: ' + marca);
+
+  const codeToIdx = {};
+  cols.forEach(i => codeToIdx[SUC[i].code] = i);
+
+  // Aplicar state solo en las áreas seleccionadas
+  for(const sh of areasSel){
+    if(!plan.state || !plan.state[sh]) continue;
+    for(const r in plan.state[sh]){
+      if(!state[sh][r]) state[sh][r] = new Array(SUC.length).fill(0);
+      const cells = plan.state[sh][r];
+      for(const code in cells){
+        const idx = codeToIdx[code];
+        if(idx !== undefined) state[sh][r][idx] = +cells[code] || 0;
+      }
+    }
+  }
+
+  // Aplicar base solo en las áreas seleccionadas
+  for(const sh of areasSel){
+    if(!plan.base || !plan.base[sh]) continue;
+    for(const r in plan.base[sh]){
+      if(!BASE[sh][r]) BASE[sh][r] = new Array(SUC.length).fill(0);
+      const cells = plan.base[sh][r];
+      for(const code in cells){
+        const idx = codeToIdx[code];
+        if(idx !== undefined) BASE[sh][r][idx] = +cells[code] || 0;
+      }
+    }
+  }
+
+  // Aplicar periodo si viene
+  if(plan.meta.anio) document.getElementById('pAnio').value = plan.meta.anio;
+  if(plan.meta.mes) document.getElementById('pMes').value = plan.meta.mes;
+  if(plan.meta.version_plan) document.getElementById('pVersion').value = plan.meta.version_plan;
+  if(plan.meta.tipo) document.getElementById('pTipo').value = plan.meta.tipo;
+  if(plan.meta.frec) document.getElementById('pFrec').value = plan.meta.frec;
+
+  if(plan.meta.version_archivo) lastVersionByMarca[marca] = +plan.meta.version_archivo;
+
+  return { marca, version: plan.meta.version_archivo||1, sucursales: cols.length, areas: areasSel };
+}
+
+// Cuenta cuántos indicadores con clave tiene cada área (para mostrar en el modal)
+function contarIndicadoresPorArea(plan){
+  const counts = { Ventas:0, Posventa:0 };
+  for(const sh of ['Ventas','Posventa']){
+    if(!plan.state || !plan.state[sh]) continue;
+    counts[sh] = Object.keys(plan.state[sh]).length;
+  }
+  return counts;
+}
+
+// Modal de selección al cargar plan
+function abrirSelectorCarga(plan, contenido, filename){
+  const counts = contarIndicadoresPorArea(plan);
+  const m = contenido.metadata;
+
+  const metaInfo = [
+    m.marca    ? `<b>Marca:</b> ${m.marca}` : null,
+    m.periodo  ? `<b>Periodo:</b> ${m.periodo}` : null,
+    m.version  ? `<b>Versión:</b> ${m.version}` : null,
+    m.guardado ? `<b>Guardado:</b> ${m.guardado}` : null
+  ].filter(Boolean).join(' · ');
+
+  const marcasHTML = contenido.marcas.map(mk => {
+    const sucs = colsDeMarca(mk).length;
+    return `
+      <label style="display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;background:#fff;font-family:var(--mono);font-size:12.5px">
+        <input type="checkbox" class="carga-marca" value="${mk}" checked style="width:16px;height:16px;cursor:pointer">
+        <span><b>${mk}</b> <span style="opacity:.7">(${sucs} sucursales)</span></span>
+      </label>`;
+  }).join('');
+
+  const areasHTML = contenido.areas.map(ar => `
+      <label style="display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;cursor:pointer;background:#fff;font-family:var(--mono);font-size:12.5px">
+        <input type="checkbox" class="carga-area" value="${ar}" checked style="width:16px;height:16px;cursor:pointer">
+        <span><b>${ar}</b> <span style="opacity:.7">(${counts[ar]} indicadores)</span></span>
+      </label>`).join('');
+
+  const body = `
+    <div style="display:flex;flex-direction:column;gap:18px;padding:6px 4px">
+      <div style="background:var(--cyan-soft);border-left:3px solid var(--cyan);padding:11px 14px;border-radius:6px;font-size:12.5px;color:var(--navy);line-height:1.55">
+        <div style="font-weight:700;margin-bottom:4px">${filename}</div>
+        <div style="font-size:11.5px">${metaInfo || '(sin metadatos extra)'}</div>
+      </div>
+
+      <div>
+        <div style="font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin-bottom:8px;font-weight:700">Marcas</div>
+        <div style="display:flex;flex-direction:column;gap:8px">${marcasHTML}</div>
+      </div>
+
+      <div>
+        <div style="font-size:11px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);margin-bottom:8px;font-weight:700">Áreas</div>
+        <div style="display:flex;flex-direction:column;gap:8px">${areasHTML}</div>
+      </div>
+
+      <div style="font-size:11.5px;color:var(--muted);background:#FEF3C7;border-left:3px solid #F59E0B;padding:9px 12px;border-radius:6px;line-height:1.5">
+        Solo se actualizarán las marcas y áreas seleccionadas. El resto del plan en pantalla se conserva intacto.
+      </div>
+    </div>
+  `;
+
+  // Guardar referencias para restaurar
+  const dl = document.getElementById('modalDownload');
+  const cp = document.getElementById('modalCopy');
+  const onclickDLOriginal = dl.onclick;
+  const dlInnerOriginal = dl.innerHTML;
+  const cpDisplayOriginal = cp.style.display;
+
+  document.getElementById('modalTitle').textContent = 'Cargar plan · selecciona qué aplicar';
+  document.getElementById('modalBody').innerHTML = body;
+  cp.style.display = 'none';
+  dl.innerHTML = '<i class="ti ti-download"></i>Cargar selección';
+  dl.style.display = '';
+
+  const restaurar = () => {
+    dl.onclick = onclickDLOriginal;
+    dl.innerHTML = dlInnerOriginal;
+    cp.style.display = cpDisplayOriginal;
+  };
+
+  dl.onclick = () => {
+    const marcasSel = [...document.querySelectorAll('.carga-marca:checked')].map(c => c.value);
+    const areasSel  = [...document.querySelectorAll('.carga-area:checked')].map(c => c.value);
+    if(marcasSel.length === 0){ toast('Selecciona al menos una marca'); return; }
+    if(areasSel.length === 0){  toast('Selecciona al menos un área');   return; }
+
+    try {
+      const info = applyPlanByMarcaFiltrado(plan, marcasSel, areasSel);
+      restaurar();
+      closeModal();
+      recalcAll(); renderAll();
+      if(info.omitido){
+        toast(`Plan ${info.marca} no aplicado (no estaba seleccionado)`);
+      } else {
+        toast(`Plan ${info.marca} v${info.version} cargado · ${info.areas.join(' + ')}`);
+      }
+    } catch(err){
+      console.error(err);
+      toast('Error al aplicar: ' + err.message);
+    }
+  };
+
+  // Restaurar si cierran con X o clic afuera
+  const origX = document.getElementById('modalX').onclick;
+  document.getElementById('modalX').onclick = () => {
+    restaurar(); closeModal();
+    document.getElementById('modalX').onclick = origX;
+  };
+
+  document.getElementById('modal').classList.add('open');
+}
+
 document.getElementById('btnLoadPlan').onclick = () => {
   const i = document.createElement('input');
   i.type = 'file';
@@ -1107,9 +1433,14 @@ document.getElementById('btnLoadPlan').onclick = () => {
     rd.onload = ev => {
       try {
         const plan = JSON.parse(ev.target.result);
-        // Validar formato
+
+        // Validar mínimamente
+        if(!plan.state && !plan.meta){
+          throw new Error('Archivo no reconocido');
+        }
+
+        // Compatibilidad con formato viejo (sin meta.marca)
         if(!plan.meta || !plan.meta.marca){
-          // Compatibilidad: archivo viejo sin marca (formato anterior)
           if(plan.state && plan.base !== undefined){
             if(!confirm('Este archivo es del formato anterior (sin marca). Se cargará como plan consolidado de todas las marcas. ¿Continuar?')) return;
             state = plan.state;
@@ -1127,10 +1458,21 @@ document.getElementById('btnLoadPlan').onclick = () => {
           }
           throw new Error('Archivo no reconocido');
         }
-        // Formato nuevo por marca
-        const info = applyPlanByMarca(plan);
-        recalcAll(); renderAll();
-        toast(`Plan ${info.marca} v${info.version} cargado · ${info.sucursales} sucursales`);
+
+        // Formato nuevo: detectar contenido y decidir si abrir modal
+        const contenido = detectarContenidoPlan(plan);
+
+        // Si solo hay 1 marca Y 1 área, no tiene sentido preguntar → cargar directo
+        if(contenido.marcas.length === 1 && contenido.areas.length === 1){
+          const info = applyPlanByMarcaFiltrado(plan, contenido.marcas, contenido.areas);
+          recalcAll(); renderAll();
+          toast(`Plan ${info.marca} v${info.version} cargado · ${info.areas[0]}`);
+          return;
+        }
+
+        // De lo contrario, abrir modal para que el usuario elija
+        abrirSelectorCarga(plan, contenido, f.name);
+
       } catch(err){
         console.error(err);
         toast('Archivo inválido: ' + err.message);
